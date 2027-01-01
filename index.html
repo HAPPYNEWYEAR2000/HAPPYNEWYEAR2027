@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>สมกับดาวสำเร็จรูป</title>
-<meta name="claude:search" content="A short Thai tap-through cartoon about cheap dopamine. A small peach brain in a party hat meets instant pleasures, stops feeling them, and finds its balance again. Eight illustrated scenes with a joy-fading scroll button and a sit-still timer, a 19-question habit quiz, then three Thai brain teasers: riddles, a symbol cipher and a logic mystery, timed, ending in a New Year greeting. Also: webcomic, self-check, puzzle gift.">
+<meta name="claude:search" content="A short Thai tap-through cartoon about cheap dopamine. A small peach brain in a party hat meets instant pleasures, stops feeling them, and finds its balance again. Opens on a menu with three choices. Eight illustrated scenes with a joy-fading scroll button and a sit-still timer, a 19-question habit quiz, then three Thai brain teasers: riddles, a symbol cipher and a logic mystery, timed, ending in a New Year greeting. Also: webcomic, self-check, puzzle gift.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&display=swap">
 <style>
@@ -52,6 +52,24 @@ svg text{font:700 17px Mali,sans-serif;fill:var(--ink);text-anchor:middle}
 <g id="cake"><path class="o" fill="#fff" d="M-28 4L20-14Q28 0 28 8V28H-28Z"/><path fill="#ff8fa0" d="M-26 13H26V20H-26Z"/><circle class="o" cx="10" cy="-18" r="8" fill="#ff5a3c"/></g>
 <g id="box"><path class="o" fill="#d99a5b" d="M-28-18H28V26H-28Z"/><path fill="#fff" d="M-7-16H7V24H-7Z"/><path class="ln" d="M-28-4H28"/></g>
 </defs></svg>
+
+<style>
+#menu{grid-row:1/3;height:100%;overflow-y:auto;background:var(--teal);color:#fff;display:grid;grid-template-rows:minmax(190px,1fr) auto}
+#menu>svg{width:100%;height:100%;display:block}
+#menu>div{padding:4px max(18px,calc(50% - 300px)) 26px;display:grid;gap:12px}
+#menu h1{text-align:center;margin:0;outline:0}#menu div>p{text-align:center;margin-bottom:6px}
+#menu button{display:grid;grid-template-columns:58px minmax(0,1fr);column-gap:14px;align-items:center;text-align:left;padding:10px 16px;border-radius:20px;color:var(--ink);width:100%}
+#menu button svg{grid-row:1/3;width:58px;height:58px}#menu button b{font-size:21px;align-self:end}#menu button span{font-weight:500;font-size:15px;line-height:1.4;align-self:start}
+#mquiz{background:#ffb199}#mplay{background:#bfe9e2}
+#home{position:fixed;z-index:5;top:12px;left:12px;min-height:44px;padding:6px 16px;font-size:15px;background:#fff}
+.tohome{display:block;margin:14px auto 0;background:none;border:0;text-decoration:underline;color:inherit}
+</style>
+<div id="menu"><svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><circle cx="200" cy="136" r="100" fill="#1b7c80"/><ellipse class="o" cx="200" cy="222" rx="92" ry="12" fill="#ffd24a"/><g class="bob"><g transform="translate(96 52) scale(1.05)"><use href="#body"/><use href="#joy"/><use href="#hat"/></g><path class="ln" d="M108 158Q84 148 78 118M276 156Q306 148 314 118"/></g><use href="#star" transform="translate(76 98) scale(1.2)"/><use href="#star" transform="translate(318 96) scale(1.2)"/><use href="#star" transform="translate(36 46)"/><use href="#star" transform="translate(360 44)"/><use href="#star" transform="translate(280 30) scale(.7)"/><use href="#star" transform="translate(118 30) scale(.7)"/></svg>
+<div><h1 id="mh" tabindex="-1">สมกับดาวสำเร็จรูป</h1><p>ของขวัญปีใหม่ 2027 อยากเริ่มจากตรงไหนดี</p>
+<button id="mtoon"><svg viewBox="-46 -46 92 92" aria-hidden="true"><use href="#phone"/></svg><b>ดูการ์ตูน</b><span>รู้จัก Cheap Dopamine ใน 8 ฉาก</span></button>
+<button id="mquiz"><svg viewBox="0 0 60 60" aria-hidden="true"><rect class="o" x="10" y="6" width="40" height="48" rx="6" fill="#fff"/><path class="ln" stroke-width="4" d="M17 20l4 4 7-8M17 38l4 4 7-8M35 21h8M35 39h8"/></svg><b>ทำควิซ</b><span id="mq">สำรวจตัวเอง 19 ข้อ ตอบแค่ใช่หรือไม่ใช่</span></button>
+<button id="mplay"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M36 36L50 51" stroke="#2b1b3d" stroke-width="9" stroke-linecap="round"/><circle class="o" cx="25" cy="25" r="17" fill="#fff"/><text x="25" y="33" style="font-size:24px">?</text></svg><b>เล่นเกมไขปริศนา</b><span id="mp">3 เกมฝึกสมอง จบแล้วมีคำอวยพรรออยู่</span></button></div></div>
+<button id="home" hidden>หน้าแรก</button>
 
 <main id="reel" tabindex="-1" aria-label="การ์ตูน 8 ฉาก">
 
@@ -265,12 +283,17 @@ const G=[
 {n:'ช้อปและลุ้นรางวัล',f:'#0f5e63',i:'box',c:'#ffd24a',cut:[1,3],q:['ซื้อของตามอารมณ์ชั่ววูบ เกินสัปดาห์ละ 2 ครั้ง','ไถดูของออนไลน์แบบไม่ได้จะซื้ออะไร เกินวันละ 30 นาที','เสี่ยงโชคหรือลุ้นของ เช่น กล่อง\u2060สุ่ม กาชา เกินสัปดาห์ละครั้ง','เบื่อ เครียด หรือไม่รู้จะทำอะไร แล้วอยากซื้อของ','จ่ายกับของหรือความบันเทิงเกินงบที่ตั้งไว้เป็นประจำ'],
  r:[['ยังคุมได้ดี','เธอใช้เงินอย่างรู้ตัว ไม่ต้องซื้ออะไรเพื่อให้ใจฟู'],['เริ่มช้อปคลายเครียด','การจ่ายเงินเริ่มกลายเป็นที่ระบายอารมณ์ ถ้าไม่ระวังอาจเผลอใช้แบบไม่ทันคิดบ่อยขึ้น'],['สมติดใจการกดสั่ง','ความฟินจากการจ่ายเงินมาง่ายเกินไป นานเข้าอาจกระทบทั้งกระเป๋าเงินและชีวิตประจำวัน']],t:'ลองใส่ตะกร้าทิ้งไว้ก่อนหนึ่งคืน แล้วเอาเวลาไปจัดห้องหรือทำขนม'}];
 const Q=G.flatMap((g,k)=>g.q.map((t,j)=>({k,j,t})));
-let save=()=>{};let ans=[],where='toon',lock=0;
+let save=()=>{};let ans=[],where='menu',lock=0;
 const ask=()=>{const n=ans.length,{k,j,t}=Q[n],g=G[k];$('quiz').style.setProperty('--f',g.f);$('qi').setAttribute('href','#'+g.i);$('qg').textContent=g.n;$('qc').textContent=`ข้อ ${n+1} จาก ${Q.length}`;$('qp').firstElementChild.style.width=n/Q.length*100+'%';$('q').textContent=t;$('back').disabled=!n};
 const tell=()=>{let worst=0;$('cards').innerHTML=G.map((g,k)=>{const s=ans.filter((a,i)=>a&&Q[i].k==k).length,L=s<=g.cut[0]?0:s<=g.cut[1]?1:2,m=g.q.length;worst=Math.max(worst,L);
  return `<article style="--c:${g.c}"><header><span>${g.n}</span><b>${s}/${m}</b></header><div class="pips">${g.q.map((_,i)=>`<i class="${i<s?'on':''}"></i>`).join('')}</div><h3>${g.r[L][0]}</h3><p>${g.r[L][1]}</p>${L?`<p>${g.t}</p>`:''}</article>`}).join('');
  $('rf').setAttribute('href','#'+['joy','calm','meh'][worst])};
-const view=v=>{where=v;reel.hidden=document.querySelector('nav').hidden=v!='toon';for(const x of ['quiz','res','hub','play','end'])$(x).hidden=v!=x;if(v=='quiz')ask();if(v=='res')tell();if(v=='hub')hub();if(v=='play')open();if(v=='end')finale();if(v=='toon')go(at,true);else $(v).scrollTop=0;const t={res:'rh',hub:'hh',play:'gt',end:'eh'}[v];if(t)$(t).focus({preventScroll:true});save()};
+const view=v=>{where=v;reel.hidden=document.querySelector('nav').hidden=v!='toon';$('home').hidden=v!='toon'&&v!='quiz';if(v=='menu'){$('mq').textContent=ans.length>=Q.length?'ทำครบแล้ว กดดูผลของเธอ':ans.length?`ทำค้างไว้ที่ข้อ ${ans.length+1} กดทำต่อ`:'สำรวจตัวเอง 19 ข้อ ตอบแค่ใช่หรือไม่ใช่';$('mp').textContent=S.g>2?'เล่นครบแล้ว กดดูคำอวยพรและเฉลย':S.g||S.ms[0]?`เล่นค้างไว้ที่เกม ${S.g+1} จาก 3 กดเล่นต่อ`:'3 เกมฝึกสมอง จบแล้วมีคำอวยพรรออยู่'}for(const x of ['menu','quiz','res','hub','play','end'])$(x).hidden=v!=x;if(v=='quiz')ask();if(v=='res')tell();if(v=='hub')hub();if(v=='play')open();if(v=='end')finale();if(v=='toon')go(at,true);else $(v).scrollTop=0;const t={menu:'mh',res:'rh',hub:'hh',play:'gt',end:'eh'}[v];if(t)$(t).focus({preventScroll:true});save()};
+$('mtoon').onclick=()=>{at=0;view('toon')};
+$('mquiz').onclick=()=>view(ans.length<Q.length?'quiz':'res');
+$('mplay').onclick=()=>view(S.g>2?'end':'hub');
+$('home').onclick=()=>view('menu');
+for(const x of ['res','hub','play','end']){const b=document.createElement('button');b.className='tohome';b.textContent='กลับหน้าแรก';b.onclick=()=>view('menu');$(x).append(b)}
 const reply=a=>{if(Date.now()-lock<250||ans.length>=Q.length)return;lock=Date.now();ans.push(a);ans.length<Q.length?ask():view('res')};
 $('yes').onclick=()=>reply(1);$('no').onclick=()=>reply(0);
 $('back').onclick=()=>{ans.pop();ask()};
@@ -373,7 +396,7 @@ const deal=n=>{S=fresh();S.gift=n;S.sets=[0,1,2].map(t=>n?((n-1)*[1,2,4][t]+[0,3
 const giftNo=()=>+(location.hash.match(/^#gift-([1-8])$/)||[])[1]||0;
 const load=s=>{if(!s)try{s=JSON.parse(localStorage.getItem(KEY))}catch{}const n=giftNo();if(s?.sets&&(!n||s.gift==n)&&s.sets.every((x,t)=>x<cnt(t)))S=s;else deal(n)};
 save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
-addEventListener('hashchange',()=>{const n=giftNo();if(n&&n!=S.gift){deal(n);at=0;ans=[];view('toon')}else if(location.hash=='#sets')view('hub')});
+addEventListener('hashchange',()=>{const n=giftNo();if(n&&n!=S.gift){deal(n);at=0;ans=[];view('menu')}else if(location.hash=='#sets')view('hub')});
 
 const hub=()=>{const pick=location.hash=='#sets',began=S.ms.some(x=>x)||S.done[0];
  $('list').innerHTML=GM.map((g,t)=>`<article><h3>${g.n}</h3><b>${S.done[t]?'ผ่านแล้ว':'SET '+(S.sets[t]+1)}</b><p>${g.d}</p>${pick?`<p><select id="pick${t}" data-pick="${t}" aria-label="เลือก SET">${SETS[g.k].map((_,i)=>`<option value="${i}"${i==S.sets[t]?' selected':''}>SET ${i+1}</option>`).join('')}</select></p>`:''}</article>`).join('');
@@ -452,7 +475,7 @@ const finale=()=>{$('mins').textContent=Math.max(1,Math.round(S.ms.reduce((a,b)=
 $('replay').onclick=()=>{const n=S.gift,s=S.sets;S=fresh();S.gift=n;S.sets=s;view('hub')};
 $('toon2').onclick=()=>{at=0;view('toon')};
 
-const boot=d=>{if(d?.clips){clips=d.clips;feed()}if(d?.start){start=d.start;run()}if(d?.ans)ans=d.ans;at=d?.at||0;load(d?.S);view(location.hash=='#quiz'&&!d?.where?'quiz':d?.where||'toon')};
+const boot=d=>{if(d?.clips){clips=d.clips;feed()}if(d?.start){start=d.start;run()}if(d?.ans)ans=d.ans;at=d?.at||0;load(d?.S);view(d?.where||({'#quiz':'quiz','#sets':'hub'})[location.hash]||'menu')};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({at,clips,start,ans,where,S}));
 hot?.ready?hot.ready(boot):boot(hot?.data);
 }
