@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>สมกับดาวสำเร็จรูป</title>
+<meta name="claude:search" content="A short Thai tap-through cartoon about cheap dopamine. A small peach brain in a party hat meets instant pleasures, stops feeling them, and finds its balance again. Eight illustrated scenes with a joy-fading scroll button and a sit-still timer, a 19-question habit quiz, then three Thai brain teasers: riddles, a symbol cipher and a logic mystery, timed, ending in a New Year greeting. Also: webcomic, self-check, puzzle gift.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&display=swap">
+<style>
+:root{--ink:#2b1b3d;--sun:#ffd24a;--teal:#0f5e63;--plum:#3b1f56;--hot:#ff5a3c}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color-scheme:light;background:var(--teal);color:var(--ink);font:500 17px/1.6 Mali,"Noto Sans Thai",sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
+h1,h2{margin:0 0 6px;font-weight:700;line-height:1.25;text-wrap:balance}
+h1{font-size:clamp(32px,8vw,50px)}h2{font-size:clamp(23px,5.4vw,34px)}
+p{margin:0;text-wrap:pretty}
+button{font:inherit;font-weight:700;line-height:1.2;min-height:48px;padding:10px 22px;border:3px solid var(--ink);border-radius:26px;background:var(--sun);color:var(--ink);cursor:pointer;touch-action:manipulation}
+button:active{transform:translateY(2px)}
+button:focus-visible{outline:4px solid var(--hot);outline-offset:2px}
+#reel{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+#reel::-webkit-scrollbar{display:none}
+section{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow-y:auto;display:grid;grid-template-rows:minmax(210px,1fr) auto;background:var(--f)}
+section>svg{width:100%;height:100%;display:block}
+.say{background:#fff;border-top:4px solid var(--ink);padding:18px max(20px,calc(50% - 310px)) 20px}
+.say button{margin-top:12px}
+small{display:block;font-size:14px;margin-top:8px;color:#5d5069}
+.ln{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.o{stroke:var(--ink);stroke-width:4;stroke-linejoin:round}
+svg text{font:700 17px Mali,sans-serif;fill:var(--ink);text-anchor:middle}
+@keyframes bob{50%{transform:translateY(-7px)}}
+@keyframes drop{0%{transform:translateY(-14px);opacity:0}30%{opacity:1}100%{transform:translateY(16px);opacity:0}}
+.bob{animation:bob 2.6s ease-in-out infinite}.drop{animation:drop 1.8s ease-in infinite}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="bp" d="M40 120C14 118 8 88 28 76C18 50 46 32 66 42C76 20 112 18 122 36C146 24 174 42 168 66C192 74 192 108 168 116C160 138 132 142 118 130C104 146 74 144 66 130C56 136 44 130 40 120Z"/>
+<clipPath id="bc"><use href="#bp"/></clipPath>
+<g id="hat"><path class="o" fill="#ff5a3c" d="M76 34L104-14L120 32Q98 42 76 34Z"/><path d="M86 17L112 9M81 27L117 21" stroke="#ffd24a" stroke-width="5"/><circle class="o" cx="104" cy="-15" r="8" fill="#fff"/></g>
+<g id="body"><path class="ln" d="M80 134V162H68M118 134V162H130"/>
+<use href="#bp" fill="#ffb199"/><g clip-path="url(#bc)"><path fill="#f08c78" d="M0 112Q60 138 120 118T200 70V160H0Z"/></g>
+<use href="#bp" class="ln"/>
+<path class="ln" stroke-width="4" d="M66 42C78 50 74 60 64 60M122 36C112 44 116 56 128 54M168 66C158 62 150 70 154 78M28 76C38 74 46 82 42 90"/></g>
+<g id="joy"><circle cx="78" cy="86" r="6" fill="#2b1b3d"/><circle cx="120" cy="86" r="6" fill="#2b1b3d"/><path class="o" fill="#8d2036" d="M84 98H114Q112 118 99 118T84 98Z"/><path fill="#ff7a66" d="M56 96h14v8H56zM128 96h14v8h-14z" opacity=".7"/></g>
+<g id="calm"><path class="ln" d="M70 86Q78 94 86 86M112 86Q120 94 128 86M88 102Q99 112 110 102"/></g>
+<g id="meh"><path class="ln" d="M70 82H86M112 82H128M88 106H110"/><circle cx="78" cy="88" r="5" fill="#2b1b3d"/><circle cx="120" cy="88" r="5" fill="#2b1b3d"/></g>
+<g id="daze"><circle class="o" cx="78" cy="87" r="13" fill="#fff"/><circle class="o" cx="120" cy="87" r="13" fill="#fff"/><circle cx="78" cy="92" r="3" fill="#2b1b3d"/><circle cx="120" cy="92" r="3" fill="#2b1b3d"/><path d="M64 78H92M106 78H134" class="ln"/><path class="ln" d="M86 113Q92 107 99 112T112 112"/></g>
+<path id="star" class="o" d="M0-18L5-6L18-5L8 4L12 17L0 10L-12 17L-8 4L-18-5L-5-6Z" fill="#ffd24a"/>
+<path id="dp" class="o" d="M0-15Q13 2 0 10Q-13 2 0-15Z" fill="#ff5a3c"/>
+<g id="phone"><rect class="o" x="-22" y="-38" width="44" height="76" rx="8" fill="#2b1b3d"/><rect x="-16" y="-30" width="32" height="58" rx="3" fill="#7fe3dc"/><path d="M-6-12L10-1L-6 10Z" fill="#fff"/></g>
+<g id="cake"><path class="o" fill="#fff" d="M-28 4L20-14Q28 0 28 8V28H-28Z"/><path fill="#ff8fa0" d="M-26 13H26V20H-26Z"/><circle class="o" cx="10" cy="-18" r="8" fill="#ff5a3c"/></g>
+<g id="box"><path class="o" fill="#d99a5b" d="M-28-18H28V26H-28Z"/><path fill="#fff" d="M-7-16H7V24H-7Z"/><path class="ln" d="M-28-4H28"/></g>
+</defs></svg>
+
+<main id="reel" tabindex="-1" aria-label="การ์ตูน 8 ฉาก">
+
+<section style="--f:#0f5e63"><svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMax slice" role="img" aria-label="สมองใส่หมวกปาร์ตี้นั่งโซฟาถือมือถือ มีดาวลอยรอบตัว">
+<circle cx="200" cy="170" r="150" fill="#1b7c80"/><path d="M-400 270H800V700H-400Z" fill="#0a464b"/>
+<path class="o" fill="#ff5a3c" d="M90 160Q90 110 140 110H260Q310 110 310 160V270H90Z"/><path class="o" fill="#e0432a" d="M66 190Q66 166 90 166T114 190V282H66ZM286 190Q286 166 310 166T334 190V282H286Z"/><path class="o" fill="#ff7a5c" d="M114 224H286V282H114Z"/>
+<g class="bob"><g transform="translate(106 88) scale(.95)"><use href="#body"/><use href="#joy"/><use href="#hat"/></g><path class="ln" d="M252 196Q268 210 278 192M126 196Q112 212 122 222"/><use href="#phone" transform="translate(284 172) rotate(12)"/></g>
+<use href="#star" transform="translate(66 90)"/><use href="#star" transform="translate(338 84) scale(1.3) rotate(12)"/><use href="#star" transform="translate(290 42) scale(.7)"/><use href="#star" transform="translate(108 42) scale(.8) rotate(-14)"/></svg>
+<div class="say"><h1>สมกับดาวสำเร็จรูป</h1><p>การ์ตูนสั้นเรื่อง Cheap Dopamine หรือความสุขที่ได้มาง่ายเกินไป</p></div></section>
+
+<section style="--f:#ffd24a"><svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="สมกอดหนังสือ หยดโดพามีนโปรยลงมา และจดโน้ตว่าดี ทำอีก">
+<circle cx="150" cy="180" r="130" fill="#ffe38c"/><path d="M-400 286H800V700H-400Z" fill="#f0b429"/>
+<g transform="translate(34 88) scale(1.2)"><use href="#body"/><use href="#joy"/><use href="#hat"/></g>
+<path class="ln" d="M246 206Q268 214 282 196"/>
+<g transform="rotate(6 320 170)"><rect class="o" x="262" y="112" width="120" height="104" rx="6" fill="#fff"/><path class="o" fill="#0f5e63" d="M262 112H382V128H262Z"/><text x="322" y="162">อันนี้ดี!</text><text x="322" y="192">ทำอีกนะ</text></g>
+<g class="drop"><use href="#dp" transform="translate(50 60)"/></g><g class="drop" style="animation-delay:.5s"><use href="#dp" transform="translate(98 34)"/></g><g class="drop" style="animation-delay:.9s"><use href="#dp" transform="translate(222 52)"/></g><g class="drop" style="animation-delay:1.3s"><use href="#dp" transform="translate(268 78)"/></g></svg>
+<div class="say"><h2>นี่คือ “สม” สมองของเราเอง</h2><p>พอเจอเรื่องดีๆ สมจะปล่อย<b>โดพามีน</b> แล้วจดไว้ว่าคราวหน้าเอาอีก วงจรนี้มีชื่อว่า<b>ระบบรางวัล</b></p></div></section>
+
+<section style="--f:#bfe9e2"><svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="สมปีนบันไดสามขั้น ทำกับข้าว ซ้อมดนตรี คุยกับเพื่อน เพื่อไปหาดาว">
+<circle cx="330" cy="70" r="62" fill="#e9fbf6"/><path d="M-400 240Q-100 180 120 236T800 190V700H-400Z" fill="#8fd3c6"/>
+<path class="o" fill="#fff" d="M20 700V268H148V218H276V168H404V700Z"/><path fill="#d6ece8" d="M22 300H402V700H22Z"/>
+<text x="84" y="294">ทำกับข้าว</text><text x="212" y="246">ซ้อมดนตรี</text><text x="338" y="196">คุยกับเพื่อน</text>
+<g transform="translate(130 80) scale(.84) rotate(-4 100 100)"><use href="#body"/><use href="#calm"/><use href="#hat"/></g><path class="ln" d="M276 156Q300 150 306 126M150 168Q134 178 140 192"/>
+<path d="M130 120q-9 12 0 16q9-4 0-16M118 146q-7 10 0 13q7-3 0-13" fill="#4db4d8"/>
+<g class="bob"><use href="#star" transform="translate(338 70) scale(2.1)"/></g></svg>
+<div class="say"><h2>เมื่อก่อน กว่าจะได้ดาวต้องออกแรง</h2><p>เหนื่อยก่อนแล้วค่อยชื่นใจ ดาวจึงมาแบบพอดีๆ และสมก็ยังสมดุลอยู่</p></div></section>
+
+<section style="--f:#3b1f56"><svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="สายพานส่งมือถือ เค้ก และกล่องพัสดุมาหาสมไม่หยุด">
+<path d="M-400-400H800V200H-400Z" fill="#4c2a6d"/><circle cx="200" cy="120" r="110" fill="#5f3885"/>
+<g transform="translate(104 34) scale(.96)"><use href="#body"/><use href="#joy"/><use href="#hat"/></g><path class="ln" d="M126 142Q92 140 84 116M252 140Q296 138 306 110"/>
+<use href="#star" transform="translate(80 92) scale(1.2)"/><use href="#star" transform="translate(312 88) scale(1.2)"/><use href="#star" transform="translate(40 50)"/><use href="#star" transform="translate(356 44)"/><use href="#star" transform="translate(262 30) scale(.8)"/><use href="#star" transform="translate(134 26) scale(.8)"/>
+<path class="o" fill="#8a7a9c" d="M-400 246H800V272H-400Z"/><path class="ln" d="M-400 259H800" stroke-dasharray="4 26"/><path fill="#2b1b3d" d="M-400 274H800V700H-400Z"/>
+<g class="bob"><use href="#phone" transform="translate(70 204)"/></g><g class="bob" style="animation-delay:.4s"><use href="#cake" transform="translate(200 214)"/></g><g class="bob" style="animation-delay:.8s"><use href="#box" transform="translate(330 214)"/></g>
+<g style="--ink:#fff"><text x="70" y="302">จอ</text><text x="200" y="302">ของกิน</text><text x="330" y="302">ช้อปและลุ้น</text></g></svg>
+<div class="say"><h2>เดี๋ยวนี้แค่ขยับนิ้ว ดาวก็มาส่ง</h2><p>ไถฟีด ดูคลิปสั้น กินหวานแก้เบื่อ กดของลดราคา ลุ้นรางวัล ความฟินที่แทบไม่ต้องลงแรงแบบนี้เรียกว่า <b>Cheap Dopamine</b></p></div></section>
+
+<section style="--f:#3b1f56"><svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="สมถือมือถือ ข้างๆ มีหลอดวัดความฟินที่ลดลงเรื่อยๆ">
+<circle cx="160" cy="170" r="134" fill="#4c2a6d"/><path d="M-400 280H800V700H-400Z" fill="#2b1b3d"/>
+<g id="hop"><g transform="translate(36 78) scale(1.2)"><use href="#body"/><use id="face" href="#joy"/><use href="#hat"/></g><path class="ln" d="M240 200Q256 220 262 206"/><use href="#phone" transform="translate(266 186) rotate(10)"/></g>
+<rect class="o" x="322" y="60" width="44" height="200" rx="22" fill="#fff"/><clipPath id="tube"><rect x="324" y="62" width="40" height="196" rx="20"/></clipPath><g clip-path="url(#tube)"><rect id="lv" x="324" y="62" width="40" height="200" fill="#ffd24a" style="transition:transform .5s"/></g>
+<text x="344" y="46" style="fill:#fff">ความฟิน</text></svg>
+<div class="say"><h2 id="m1">ลองกดให้สมดูคลิปสิ</h2><p id="m2" aria-live="polite">คลิปแรกฟินเต็มหลอดเลย แล้วคลิปต่อๆ ไปล่ะ</p><button id="more">ไถอีกคลิป</button><small>ระดับในหลอดเป็นภาพเปรียบเทียบ ไม่ใช่ค่าที่วัดจริง</small></div></section>
+
+<section style="--f:#7d8798"><svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="สมนั่งหมดแรง รอบตัวมีป้ายผลกระทบห้าข้อ">
+<path d="M-400 262H800V700H-400Z" fill="#5c6577"/><ellipse cx="200" cy="284" rx="96" ry="12" fill="#434b5b"/>
+<g transform="translate(108 124) scale(.92)"><use href="#body"/><use href="#daze"/><use href="#hat" transform="rotate(24 98 30)"/></g><path class="ln" d="M122 224Q104 236 108 256M262 220Q282 236 276 256"/>
+<g id="tags"></g></svg>
+<div class="say"><h2>นานเข้า สมก็เริ่มล้า</h2><p>เรื่องที่เคยสนุกอย่างอ่านหนังสือหรือออกกำลังกายกลายเป็นจืด ทั้งที่มันยังดีเหมือนเดิม แค่สมชินกับของแรงไปแล้ว</p></div></section>
+
+<section style="--f:#ffe08a"><svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="สมวางมือถือลงกล่อง แล้วรดน้ำต้นไม้ ข้างๆ มีหนังสือ">
+<circle cx="316" cy="84" r="54" fill="#fff3c4"/><path d="M-400 250Q-60 214 200 252T800 236V700H-400Z" fill="#8ccf9b"/><path d="M-400 290H800V700H-400Z" fill="#5fae78"/>
+<g transform="translate(92 98) scale(1.04)"><use href="#body"/><use href="#calm"/><use href="#hat"/></g>
+<path class="ln" d="M274 214Q288 220 294 206"/><path class="o" fill="#0f5e63" d="M290 184H326V214H290Z"/><path class="ln" d="M326 206L342 186M290 190Q276 198 290 208"/><path d="M344 194v10M352 190v14M349 212v8" stroke="#2f9cc4" stroke-width="4" stroke-linecap="round"/>
+<path class="ln" d="M352 262V234"/><path class="o" fill="#3f9a5c" d="M352 246Q328 244 328 226Q350 224 352 246ZM352 240Q374 236 376 218Q354 218 352 240Z"/><path class="o" fill="#ff5a3c" d="M330 260H374L366 298H338Z"/>
+<use href="#phone" transform="translate(56 222) rotate(-10) scale(.8)"/><path class="o" fill="#d99a5b" d="M16 236H98V298H16Z"/><text x="57" y="273" style="font-size:16px">พักก่อน</text>
+<g transform="translate(66 104) rotate(-8)"><path class="o" fill="#fff" d="M0 0Q-22-14-42-4V34Q-22 24 0 38Q22 24 42 34V-4Q22-14 0 0Z"/><path class="ln" stroke-width="3" d="M0 0V38M-32 8Q-20 4-10 10M-32 20Q-20 16-10 22M32 8Q20 4 10 10M32 20Q20 16 10 22"/></g></svg>
+<div class="say"><h2>ข่าวดีคือ สมฟื้นได้</h2><p>เคล็ดลับอยู่ที่การ<b>แทนที่</b> ถ้าไถฟีดเท่าเดิมแล้วแค่เพิ่มกิจกรรมใหม่ก็คงไม่ช่วยเท่าไร ลองสลับเวลาบางช่วงไปอ่านหนังสือ ต่อจิ๊กซอว์ ทำขนม เดินเล่น ปลูกต้นไม้ หรือนอนให้พอ แล้วสมจะค่อยๆ กลับมาฟินกับเรื่องธรรมดา</p></div></section>
+
+<section style="--f:#0f5e63"><svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="สมนั่งหลับตานิ่งๆ ใต้ท้องฟ้ากลางคืน มีดาวดวงใหญ่">
+<circle cx="200" cy="160" r="140" fill="#1b7c80"/><path d="M-400 276H800V700H-400Z" fill="#0a464b"/><ellipse class="o" cx="200" cy="284" rx="112" ry="18" fill="#ffd24a"/>
+<g class="bob" style="animation-duration:5s"><g transform="translate(92 106) scale(1.08)"><use href="#body"/><use href="#calm"/><use href="#hat"/></g><path class="ln" d="M112 212Q92 232 118 250M286 212Q308 232 282 250"/></g>
+<use href="#star" transform="translate(66 74)"/><use href="#star" transform="translate(326 62) scale(1.5)"/><use href="#star" transform="translate(360 150) scale(.7)"/><use href="#star" transform="translate(40 160) scale(.7)"/></svg>
+<div class="say"><h2>ลองนั่งนิ่งๆ เป็นเพื่อนสมไหม</h2><p id="t1" aria-live="polite">กดเริ่ม วางมือถือลง แล้วไม่ต้องทำอะไรเลย ทนไม่ไหวเมื่อไรค่อยกดหยุด</p><button id="go">เริ่มจับเวลา</button><small>แบบทดสอบเล่นๆ ไม่ใช่การวินิจฉัย ผลเปลี่ยนไปได้ตามอารมณ์และสิ่งรอบตัว</small></div></section>
+</main>
+
+<style>
+[hidden]{display:none!important}
+#quiz,#res{grid-row:1/3;height:100%;overflow-y:auto}
+#quiz{display:grid;grid-template-rows:minmax(210px,1fr) auto;background:var(--f);transition:background .3s}
+#quiz>svg{width:100%;height:100%;display:block}
+#quiz .say{padding-bottom:22px}
+#qn{display:flex;justify-content:space-between;font-size:15px;color:#5d5069}
+#qp{height:10px;border-radius:5px;background:#e6dfec;overflow:hidden;margin:8px 0 16px}
+#qp i{display:block;height:100%;width:0;background:var(--hot);transition:width .3s}
+#q{min-height:3.8em;font-size:clamp(22px,5.2vw,30px);margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two button{min-height:60px;font-size:20px}
+.pale{background:#fff}
+#back{border:0;background:none;padding:8px 4px;min-height:44px;text-decoration:underline;margin-top:6px}
+#back:disabled{visibility:hidden}
+#res{background:var(--sun);padding:0 max(16px,calc(50% - 340px)) 32px}
+#res>svg{display:block;width:min(100%,360px);margin:12px auto -4px}
+#rh,#hh,#gt,#eh{outline:0}#res small{color:var(--ink)}#res>h2{text-align:center;font-size:clamp(28px,7vw,42px)}
+#res>p{text-align:center;margin-bottom:18px}
+article{background:#fff;border:4px solid var(--ink);border-radius:18px;padding:16px 18px;margin-bottom:14px}
+article header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:700}
+article header b{font-size:30px;line-height:1.1;white-space:nowrap}
+.pips{display:flex;gap:5px;margin:8px 0 12px}.pips i{flex:1;height:16px;border-radius:5px;border:2.5px solid var(--ink)}
+.pips .on{background:var(--c)}
+article h3{margin:0 0 2px;font-size:20px;line-height:1.35}
+article p+p{margin-top:8px}
+#res .two{margin-top:18px}
+</style>
+<div id="quiz" hidden><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+<circle cx="200" cy="130" r="118" fill="#fff" opacity=".16"/><path d="M-400 224H800V700H-400Z" fill="#2b1b3d" opacity=".35"/>
+<g transform="translate(66 60)"><use href="#body"/><use id="qf" href="#calm"/><use href="#hat"/></g>
+<path class="ln" d="M232 166Q250 178 262 162"/><g class="bob"><use id="qi" href="#phone" transform="translate(302 148) scale(1.5)"/></g></svg>
+<div class="say"><div id="qn"><span id="qg"></span><span id="qc"></span></div><div id="qp"><i></i></div>
+<h2 id="q" aria-live="polite"></h2><div class="two"><button id="no" class="pale">ไม่ใช่</button><button id="yes">ใช่</button></div><button id="back">ย้อนกลับ</button></div></div>
+
+<style>
+.big{display:block;width:100%;min-height:60px;font-size:20px;margin-top:18px;background:var(--hot);color:#fff}
+.big:disabled{background:#d9d3e0;color:#5d5069;cursor:default}
+#hub,#play,#end{grid-row:1/3;height:100%;overflow-y:auto;background:var(--f);padding:0 max(16px,calc(50% - 340px)) 32px}
+#hub,#end{--f:#0f5e63;color:#fff}#end{--f:#ffd24a;color:var(--ink)}
+#hub>svg,#end>svg{display:block;width:min(100%,400px);margin:14px auto 0}
+#hub>h2,#end>h2{text-align:center;font-size:clamp(28px,7vw,42px)}#hub>p{text-align:center;margin-bottom:18px}
+#hub article{color:var(--ink);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:14px 18px}
+#hub article h3{margin:0}#hub article p{grid-column:1/-1;margin:0}#hub article b{white-space:nowrap}
+select,input{font:700 16px/1.3 Mali,sans-serif;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:12px;min-height:46px;width:100%;padding:8px 10px}
+select:focus-visible,input:focus-visible{outline:4px solid var(--hot);outline-offset:1px}
+#top{position:sticky;top:0;z-index:2;background:var(--f);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:12px 0 10px}
+#top h2{margin:0;font-size:clamp(20px,5vw,28px)}#top span{font-size:15px}
+#clock{grid-row:1/3;grid-column:2;font-weight:700;font-size:22px;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:14px;padding:4px 12px;font-variant-numeric:tabular-nums}
+#play article ol{margin:10px 0 0;padding-left:1.5em}#play article li{margin-bottom:8px}
+#play article h3{margin-bottom:6px}
+.rid p{margin-bottom:12px}.rid .ok{border-color:#2d8a4e;background:#e4f6e9}.rid .no{border-color:var(--hot);background:#fff0ec}
+.fb{font-weight:700;min-height:1.6em;margin:6px 0 0!important;font-size:15px}
+.cw{margin-bottom:16px}.cw p{margin-bottom:6px;font-weight:700}
+.cells{display:flex;flex-wrap:wrap;gap:4px}.sent .cells{margin-bottom:12px}
+.cell{all:unset;box-sizing:border-box;flex:0 1 42px;width:42px;border:2.5px solid var(--ink);border-radius:9px;display:grid;grid-template-rows:32px 32px;place-items:center;cursor:pointer;background:#fff;overflow:hidden}
+.cells{flex-wrap:nowrap}
+.cell b{font-size:20px;line-height:1;width:100%;height:100%;display:grid;place-items:center;border-bottom:2px solid var(--ink)}
+.cell svg{width:22px;height:22px}.cell.sel{background:var(--sun)}.cell.giv b{background:#e6dfec}.cell.bad b{background:#ffc9bd}
+.cell:focus-visible{outline:4px solid var(--hot)}
+#keys{position:sticky;bottom:0;z-index:2;margin:0 -8px 14px;background:var(--ink);border-radius:16px;padding:8px 6px}
+#keys div{display:flex;justify-content:center;gap:4px;margin-bottom:4px}
+#keys button{flex:0 1 44px;min-height:44px;padding:0;border:0;border-radius:8px;background:#fff;font-size:18px}
+#keys button.used{background:#9d90ac}#keys .del{flex-basis:70px;font-size:15px;background:var(--sun)}
+.rooms{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:5px;text-align:center;font-weight:700;font-size:15px;align-items:center}
+.room{border:3px solid var(--ink);border-radius:10px;display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:3px;background:#efe8d8}
+.room button{min-height:36px;padding:0;border:0;border-radius:6px;background:#fff;color:#8d8399;font-size:16px}.room [aria-pressed=true]{background:var(--teal);color:#fff}
+.tree{display:grid;gap:14px}.tree>div{display:grid;grid-template-columns:1fr 1fr;gap:8px}.tree>.kids{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.kids>div{border-top:4px solid var(--ink);padding-top:10px;display:grid;gap:8px}
+label{display:block;font-size:14px;font-weight:700;line-height:1.35}label select{margin-top:3px}
+.tree select,.tab select{padding:8px 3px}select.no{border-color:var(--hot);background:#fff0ec}
+.tab{display:grid;gap:12px}.tab>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.tab strong{grid-column:1/-1}
+input.no{border-color:var(--hot);background:#fff0ec}
+.tab.wide>div{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}.tab.wide{gap:18px}.tab.score>div{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.score input{padding:8px 2px;text-align:center;margin-top:3px}
+.map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 14px minmax(0,1fr);gap:5px;background:#dcecc9;border:3px solid var(--ink);border-radius:12px;padding:6px 6px 0;overflow:hidden}
+.map i{background:#5c6577;font-style:normal}.map .hr{grid-column:1/-1;height:16px;margin:0 -6px}.map .vr{margin:-5px 0}.map .rv{grid-column:1/-1;margin:2px -6px 0;background:#4db4d8;text-align:center;font-weight:700;font-size:14px;padding:3px}
+.hs{min-height:60px;padding:9px 1px 3px;border:2.5px solid var(--ink);border-top:9px solid var(--hot);border-radius:7px;background:#fff;font-size:13px;line-height:1.25;overflow-wrap:anywhere}.hs.sel{background:var(--sun)}.hs.no{background:#ffc9bd}
+#web{display:block;width:100%;max-width:440px;margin:0 auto;background:#fff6d3;border:3px solid var(--ink);border-radius:14px}
+#web path{fill:none;stroke-linecap:round}[data-p]{cursor:pointer;outline:0}[data-p] circle{fill:#fff;stroke:var(--ink);stroke-width:3}[data-p].on circle{fill:var(--sun);stroke-width:5}[data-p]:focus-visible circle{stroke:var(--hot);stroke-width:5}#web text{font-size:14px}
+.rels{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0}.rels button{display:flex;align-items:center;gap:7px;padding:6px 10px;min-height:46px;font-size:15px;background:#fff;border-width:2.5px;border-radius:14px}.rels b{margin-left:auto}.rels button:disabled{background:#f1edf5;color:#5d5069;border-color:#a89bb8;cursor:default}#cut{grid-column:1/-1;justify-content:center}
+#wt p{margin:0 0 4px;font-size:15px}#wt .bad{color:#c22a10;font-weight:700;text-decoration:underline}
+.ns{text-align:center;font-weight:700;font-size:14px}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.chips button{min-height:44px;padding:6px 12px;font-size:15px;border-width:2.5px;background:#fff}.chips .used{background:#d9d3e0;color:#5d5069}
+.key{background:#fff6d3}.key h3{font-size:24px}.key ul{margin:6px 0 0;padding-left:1.2em}
+.wish{text-align:center;background:var(--teal);color:#fff;padding:24px 18px}.wish b{display:block;font-size:clamp(48px,14vw,76px);line-height:1.1;color:var(--sun)}.wish p{font-size:19px}
+details{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:10px 16px;margin-bottom:10px}summary{font-weight:700;cursor:pointer;min-height:32px}
+#say{color:#fff;font-weight:700;text-align:center;min-height:1.6em}
+</style>
+<div id="hub" hidden><svg viewBox="0 0 400 200" aria-hidden="true"><circle cx="200" cy="120" r="96" fill="#1b7c80"/><g transform="translate(102 32) scale(.95)"><use href="#body"/><use href="#joy"/><use href="#hat"/></g><path class="ln" d="M258 128Q276 140 288 124"/><path d="M322 128L344 158" stroke="#2b1b3d" stroke-width="13" stroke-linecap="round"/><circle cx="306" cy="106" r="27" fill="#cdf3f0" class="o" style="stroke-width:7"/><path class="ln" style="stroke:#fff" d="M292 104Q294 92 306 90"/><text x="84" y="86" style="font-size:54px;fill:#ffd24a">?</text><text x="50" y="150" style="font-size:34px;fill:#ff8f78">?</text></svg>
+<h2 tabindex="-1" id="hh">ภารกิจพาสมกลับมาสมดุล</h2><p>ไขปริศนา 3 เกม ทุกนาทีที่ใช้คิดคือนาทีที่ไม่ได้ไถฟีด</p><div id="list"></div><button class="big" id="start">เริ่มไขปริศนา</button></div>
+<div id="play" hidden><header id="top"><h2 id="gt" tabindex="-1"></h2><div id="clock" aria-label="เวลาที่ใช้">0:00</div><span id="gs"></span></header><div id="gb"></div><p id="say" role="status"></p><div class="two" id="acts"><button id="give" class="pale">ดูเฉลย</button><button id="chk">ตรวจคำตอบ</button></div><div id="sol"></div></div>
+<div id="end" hidden><svg viewBox="0 0 400 210" aria-hidden="true"><circle cx="200" cy="124" r="86" fill="#ffe38c"/><g class="bob"><g transform="translate(102 40)"><use href="#body"/><use href="#joy"/><use href="#hat"/></g><path class="ln" d="M112 136Q88 128 82 100M270 134Q302 126 304 98"/></g><g fill="#0f5e63"><circle cx="50" cy="60" r="8"/><circle cx="350" cy="50" r="7"/><circle cx="330" cy="150" r="6"/></g><g fill="#ff5a3c"><path d="M70 150l18 6-6 12zM336 92l16-8 4 14zM112 28l14 4-8 12z"/></g><g fill="#fff"><circle cx="280" cy="34" r="7"/><circle cx="40" cy="116" r="6"/></g></svg>
+<article class="wish"><h2 tabindex="-1" id="eh">ยินดีด้วย</h2><p>คุณลด Cheap Dopamine ได้</p><b id="mins"></b><p>นาที</p><p>ในปีใหม่นี้ ขอให้คุณมีความสุขสมหวังทุกประการ</p><p><strong>สวัสดีปีใหม่</strong></p></article>
+<div id="all"></div><div class="two"><button id="replay">เล่นอีกครั้ง</button><button id="toon2" class="pale">ดูการ์ตูน</button></div></div>
+
+<div id="res" hidden><svg viewBox="0 0 400 220" aria-hidden="true"><circle cx="200" cy="130" r="88" fill="#ffe38c"/><g transform="translate(106 44) scale(.95)"><use href="#body"/><use id="rf" href="#joy"/><use href="#hat"/></g><use href="#star" transform="translate(70 80) scale(1.2)"/><use href="#star" transform="translate(334 96) scale(1.4)"/><use href="#star" transform="translate(300 34) scale(.7)"/></svg>
+<h2 tabindex="-1" id="rh">ผลของเธอมาแล้ว</h2><p>ยิ่งคะแนนน้อย สมยิ่งสบาย</p><div id="cards"></div>
+<small>แบ่งช่วงคะแนนตามแบบสำรวจในหนังสือ ใช้สังเกตตัวเองเบื้องต้น ไม่ใช่การวินิจฉัย คำตอบอยู่ในเครื่องนี้เท่านั้น ไม่มีใครเห็น รวมถึงคนที่ส่งลิงก์นี้ให้</small>
+<button id="toplay" class="big">ไปเล่นเกมไขปริศนา</button><div class="two"><button id="again" class="pale">ทำใหม่</button><button id="toon" class="pale">ดูการ์ตูน</button></div></div>
+
+
+<style>
+nav{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--ink);padding:10px max(16px,calc(50% - 310px))}
+nav div{height:10px;border-radius:5px;background:#5a4870;overflow:hidden}
+nav i{display:block;height:100%;width:12.5%;background:var(--sun);transition:width .3s}
+#prev{background:#fff}#prev:disabled{opacity:.35;cursor:default}
+</style>
+<nav aria-label="เปลี่ยนฉาก"><button id="prev">ก่อนหน้า</button><div role="progressbar" aria-label="ความคืบหน้า" aria-valuemin="1" aria-valuemax="8" id="bar"><i></i></div><button id="next">ถัดไป</button></nav>
+
+<script>
+{
+const $=i=>document.getElementById(i),reel=$('reel'),N=reel.children.length;
+$('tags').innerHTML=[['คิดช้าลง',68,150,-5],['จดจ่อยาก',92,92,-4],['เบื่อง่าย',200,48,0],['หมดไฟไว',310,92,4],['หยุดยาก',334,150,5]]
+ .map(([t,x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r})"><rect class="o" x="-52" y="-20" width="104" height="38" rx="8" fill="#fff"/><text y="6">${t}</text></g>`).join('');
+
+let at=0,clips=1,start=0,tick=0;
+const show=()=>{$('prev').disabled=!at;$('next').textContent=at==N-1?'ทำควิซ':at?'ถัดไป':'เริ่มเรื่อง';$('bar').firstElementChild.style.width=(at+1)/N*100+'%';$('bar').setAttribute('aria-valuenow',at+1)};
+const go=(n,quick)=>{at=Math.max(0,Math.min(N-1,n));reel.scrollTo({left:at*reel.clientWidth,behavior:quick||matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});show()};
+let settle;
+reel.addEventListener('scroll',()=>{clearTimeout(settle);settle=setTimeout(()=>{if(reel.hidden)return;at=Math.round(reel.scrollLeft/reel.clientWidth);show()},90)});
+addEventListener('resize',()=>{if(!reel.hidden)go(at,true)});
+$('next').onclick=()=>at==N-1?view(ans.length<Q.length?'quiz':'res'):go(at+1);
+$('prev').onclick=()=>go(at-1);
+addEventListener('keydown',e=>{if(reel.hidden)return;if(e.key=='ArrowRight'){e.preventDefault();go(at+1)}if(e.key=='ArrowLeft'){e.preventDefault();go(at-1)}});
+
+const steps=[[1,'joy','ลองกดให้สมดูคลิปสิ','คลิปแรกฟินเต็มหลอดเลย แล้วคลิปต่อๆ ไปล่ะ'],
+[.68,'joy','คลิปที่ 2 ก็ยังสนุกนะ','แต่หลอดลดลงนิดหนึ่ง สังเกตไหม'],
+[.42,'meh','คลิปที่ 3 เริ่มเฉยๆ','“มีอันที่เด็ดกว่านี้ไหมนะ”'],
+[.22,'meh','คลิปที่ 4 นิ้วไถไปเอง','สมไม่ได้อยากดูแล้ว แต่ก็ยังไม่หยุด'],
+[.09,'daze','คลิปที่ 5 แทบไม่รู้สึกอะไร','พอโดนกระตุ้นถี่ๆ ตัวรับโดพามีนจะไวน้อยลง ต้องดูมากขึ้นเรื่อยๆ ถึงจะฟินเท่าเดิม โดพามีนไม่ใช่ตัวร้าย ปัญหาคือมันมาง่ายและถี่เกินไป']];
+const feed=()=>{const [l,f,a,b]=steps[clips-1];$('lv').style.transform=`translateY(${(1-l)*200}px)`;$('face').setAttribute('href','#'+f);$('m1').textContent=a;$('m2').textContent=b;$('more').textContent=clips==5?'ลองใหม่':'ไถอีกคลิป'};
+$('more').onclick=()=>{clips=clips%5+1;feed();if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('hop').animate([{transform:'none'},{transform:`translateY(${-34*steps[clips-1][0]}px)`},{transform:'none'}],{duration:420,easing:'ease-out'})};
+
+const mmss=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0'),secs=()=>Math.floor((Date.now()-start)/1000);
+const run=()=>{$('go').textContent='หยุด 0:00';$('t1').textContent='หายใจสบายๆ สมนั่งอยู่ข้างๆ นะ';clearInterval(tick);tick=setInterval(()=>$('go').textContent='หยุด '+mmss(secs()),500)};
+$('go').onclick=()=>{
+ if(!start){start=Date.now();run();return}
+ const s=secs(),m=s/60;clearInterval(tick);start=0;
+ const [lv,say]=m<3?['วิกฤต','ไม่ต้องตกใจ สมแค่ชินกับความคึกคัก พรุ่งนี้ลองเพิ่มอีกสักนาที']:m<8?['เฝ้าระวัง','เริ่มนิ่งได้แล้ว ลองหาเวลาว่างจากจอวันละนิด']:m<15?['เริ่มมีความเสี่ยง','เก่งมาก อีกนิดเดียวก็ถึงระดับสมดุล']:['สมดุล','สุดยอด สมขอคารวะ'];
+ $('t1').textContent=`นิ่งได้ ${Math.floor(m)} นาที ${s%60} วินาที เกณฑ์ในหนังสือจัดเป็นระดับ “${lv}” ${say}`;$('go').textContent='จับเวลาอีกครั้ง'};
+
+const G=[
+{n:'หน้าจอและโซเชียล',f:'#3b1f56',i:'phone',c:'#7fe3dc',cut:[2,5],q:['เปิดโซเชียลแบบไม่มีจุดหมาย เกินวันละ 10 ครั้ง','รวมเวลาเล่นโซเชียลแล้ว เกินวันละ 2 ชั่วโมง','ไถคลิปสั้นรวมแล้ว เกินวันละ 30 นาที','ดูซีรีส์หรือหนังรวดเดียว นานเกิน 2 ชั่วโมง','เผลอเข้าโซเชียลตอนทำงานหรือเรียน ทั้งที่ไม่ได้ตั้งใจ','เล่นโซเชียลก่อนหลับหรือทันทีที่ตื่น จนเป็นกิจวัตร','ว่างเมื่อไร ก็อยากเปิดโซเชียลเมื่อนั้น','ไม่ได้เช็กโซเชียลนานกว่าปกติแล้วอึดอัด ไม่สบายใจ','เข้าโซเชียลเพื่อแก้เบื่อ คลายเครียด หรือเลี่ยงงานที่ควรทำ'],
+ r:[['ยังคุมได้ดี','เธอเป็นฝ่ายเลือกเองว่าจะเล่นเมื่อไร สมยังไม่ต้องพึ่งหน้าจอมากนัก'],['เริ่มชินกับจอ','พอเบื่อหรือเครียดก็หันหาโซเชียลบ่อยไปหน่อย สมาธิอาจเริ่มหลุดง่าย ปรับตอนนี้ยังทันสบายๆ'],['สมติดของง่ายแล้ว','ความสุขแบบเร็วๆ เริ่มทำให้หยุดเล่นยาก นานไปอาจกระทบสมาธิ งาน และชีวิตประจำวัน']],t:'ลองสลับช่วงไถฟีดสักช่วงเป็นอ่านหนังสือหรือต่อจิ๊กซอว์'},
+{n:'ของกินและเครื่องดื่ม',f:'#c9432b',i:'cake',c:'#ff8fa0',cut:[1,3],q:['กินของหวานหรือดื่มน้ำหวานๆ เกินวันละครั้งเป็นประจำ','กินอาหารขยะหรืออาหารไขมันสูง เกินสัปดาห์ละ 3 ครั้ง','หยิบขนมเข้าปากแบบไม่รู้ตัว เช่น ตอนดูมือถือ','กินเพราะเบื่อ เครียด หรือหงุดหงิด มากกว่ากินเพราะหิว','พอได้เริ่มกินแล้วหยุดยาก ถึงจะอิ่มแล้วก็ตาม'],
+ r:[['ยังคุมได้ดี','เธอแยกออกว่าตอนไหนหิวจริง ตอนไหนแค่อยาก'],['เริ่มกินตามอารมณ์','บางครั้งของกินกลายเป็นตัวช่วยปลอบใจหรือเติมช่วงว่างๆ รู้ตัวไว้ก่อนจะได้ไม่กลายเป็นนิสัยที่หยุดยาก'],['สมพึ่งของกินบ่อย','ของกินกลายเป็นทางลัดสู่ความสบายใจชั่วคราว ปล่อยไว้นานอาจกระทบสุขภาพและชีวิตประจำวัน']],t:'ลองถามใจตัวเองว่าตอนนี้รู้สึกอะไรอยู่ แล้วหาเพื่อนคุยหรือออกไปเดินเล่น ถ้าเรื่องกินทำให้ทุกข์ใจ คุยกับหมอหรือนักจิตวิทยาได้เลยนะ'},
+{n:'ช้อปและลุ้นรางวัล',f:'#0f5e63',i:'box',c:'#ffd24a',cut:[1,3],q:['ซื้อของตามอารมณ์ชั่ววูบ เกินสัปดาห์ละ 2 ครั้ง','ไถดูของออนไลน์แบบไม่ได้จะซื้ออะไร เกินวันละ 30 นาที','เสี่ยงโชคหรือลุ้นของ เช่น กล่อง\u2060สุ่ม กาชา เกินสัปดาห์ละครั้ง','เบื่อ เครียด หรือไม่รู้จะทำอะไร แล้วอยากซื้อของ','จ่ายกับของหรือความบันเทิงเกินงบที่ตั้งไว้เป็นประจำ'],
+ r:[['ยังคุมได้ดี','เธอใช้เงินอย่างรู้ตัว ไม่ต้องซื้ออะไรเพื่อให้ใจฟู'],['เริ่มช้อปคลายเครียด','การจ่ายเงินเริ่มกลายเป็นที่ระบายอารมณ์ ถ้าไม่ระวังอาจเผลอใช้แบบไม่ทันคิดบ่อยขึ้น'],['สมติดใจการกดสั่ง','ความฟินจากการจ่ายเงินมาง่ายเกินไป นานเข้าอาจกระทบทั้งกระเป๋าเงินและชีวิตประจำวัน']],t:'ลองใส่ตะกร้าทิ้งไว้ก่อนหนึ่งคืน แล้วเอาเวลาไปจัดห้องหรือทำขนม'}];
+const Q=G.flatMap((g,k)=>g.q.map((t,j)=>({k,j,t})));
+let save=()=>{};let ans=[],where='toon',lock=0;
+const ask=()=>{const n=ans.length,{k,j,t}=Q[n],g=G[k];$('quiz').style.setProperty('--f',g.f);$('qi').setAttribute('href','#'+g.i);$('qg').textContent=g.n;$('qc').textContent=`ข้อ ${n+1} จาก ${Q.length}`;$('qp').firstElementChild.style.width=n/Q.length*100+'%';$('q').textContent=t;$('back').disabled=!n};
+const tell=()=>{let worst=0;$('cards').innerHTML=G.map((g,k)=>{const s=ans.filter((a,i)=>a&&Q[i].k==k).length,L=s<=g.cut[0]?0:s<=g.cut[1]?1:2,m=g.q.length;worst=Math.max(worst,L);
+ return `<article style="--c:${g.c}"><header><span>${g.n}</span><b>${s}/${m}</b></header><div class="pips">${g.q.map((_,i)=>`<i class="${i<s?'on':''}"></i>`).join('')}</div><h3>${g.r[L][0]}</h3><p>${g.r[L][1]}</p>${L?`<p>${g.t}</p>`:''}</article>`}).join('');
+ $('rf').setAttribute('href','#'+['joy','calm','meh'][worst])};
+const view=v=>{where=v;reel.hidden=document.querySelector('nav').hidden=v!='toon';for(const x of ['quiz','res','hub','play','end'])$(x).hidden=v!=x;if(v=='quiz')ask();if(v=='res')tell();if(v=='hub')hub();if(v=='play')open();if(v=='end')finale();if(v=='toon')go(at,true);else $(v).scrollTop=0;const t={res:'rh',hub:'hh',play:'gt',end:'eh'}[v];if(t)$(t).focus({preventScroll:true});save()};
+const reply=a=>{if(Date.now()-lock<250||ans.length>=Q.length)return;lock=Date.now();ans.push(a);ans.length<Q.length?ask():view('res')};
+$('yes').onclick=()=>reply(1);$('no').onclick=()=>reply(0);
+$('back').onclick=()=>{ans.pop();ask()};
+$('again').onclick=()=>{ans=[];view('quiz')};
+$('toon').onclick=()=>{at=0;view('toon')};
+
+/* ---------- เกมไขปริศนา: เพิ่ม SET ใหม่ต่อท้ายรายการใน SETS ได้เลย ---------- */
+const SETS={
+riddle:[
+[{q:'บ้านหลังเล็กผิวเรียบ ไม่มีกลอน ไม่มีกุญแจ เจ้าของบ้านอยู่ข้างในตั้งแต่ยังไม่เกิด วันไหนอยากออกมาดูโลกก็ต้องเจาะผนังบ้านตัวเอง',a:['ไข่','ไข่ไก่','ฟองไข่','เปลือกไข่','ไข่นก','ไข่เป็ด']},
+ {q:'แดดจ้าฉันมา ไฟดับฉันไป บางเวลาตัวยาวกว่าเธอ บางเวลาหดสั้นอยู่ใต้เท้า ไปไหนไปกันแต่ไม่เคยพูดกับเธอสักคำ',a:['เงา','เงาตัวเอง','เงาของเรา','เงาคน']},
+ {q:'เธอใช้ฉันทั้งวันทั้งคืนโดยไม่ต้องจ่ายเงิน ลูกโป่งพองได้เพราะมีฉันอยู่ข้างใน แต่ลองคว้าดูก็ไม่ติดมือ',a:['อากาศ','ลม','ออกซิเจน','ลมหายใจ']},
+ {q:'ฉันพับใส่กระเป๋าได้ ทั้งที่ข้างในมีภูเขา แม่น้ำ และถนนหลายร้อยสาย คนหลงทางชอบถามฉัน แต่ฉันไม่เคยออกเดินสักก้าว',a:['แผนที่','แผนที่โลก','แผนที่กระดาษ']}],
+[{q:'สามพี่น้องเดินวนรอบลานกลม คนอ้วนเตี้ยเดินช้าที่สุด คนผอมบางวิ่งเร็วที่สุด ถ้าทั้งสามหยุดเดินเมื่อไร เธออาจไปทำงานสาย',a:['นาฬิกา','เข็มนาฬิกา','นาฬิกาแขวน','นาฬิกาข้อมือ']},
+ {q:'ให้ฉันกินไม้ฉันยิ่งโต ให้ฉันดื่มน้ำฉันก็ตาย อยู่ในเตาฉันช่วยทำกับข้าว แต่หลุดออกมาเมื่อไรต้องรีบเรียกคนมาจัดการ',a:['ไฟ','เปลวไฟ','กองไฟ','เพลิง','เปลวเพลิง']},
+ {q:'ฉันอยู่ในห้องมืดที่มีผนังเป็นกระดูก ไม่เคยเห็นแสงด้วยตัวเอง แต่รู้ว่าเธอเห็นอะไร จำอะไร และกำลังช่วยเธอเดาคำตอบข้อนี้อยู่',a:['สมอง','มันสมอง','สม']},
+ {q:'ฉันใส่เสื้อลายเหลืองดำ ไปเยี่ยมดอกไม้ทั้งวันแต่ไม่เคยเด็ด กลับถึงบ้านหกเหลี่ยมก็ทำของหวานเก็บไว้ ใครมารบกวนฉันมีเข็มอยู่เล่มเดียว',a:['ผึ้ง','ผึ้งงาน','ตัวผึ้ง']}],
+[{q:'ฉันพาเธอขี่หลังมังกรได้ทั้งที่ยังนั่งอยู่บนรถเมล์ ไม่มีใครเห็นภาพที่ฉันวาดนอกจากเธอ เด็กๆ ใช้ฉันเก่งมาก ผู้ใหญ่มักลืมว่ายังมีฉันอยู่',a:['จินตนาการ','ความคิด','ความฝัน','ฝันกลางวัน','ความคิดสร้างสรรค์','การจินตนาการ'],s:'จินตนาการ'},
+ {q:'มีเรื่องเล่าว่าฉันหล่นลงมาแล้วทำให้นักวิทยาศาสตร์คิดเรื่องแรงโน้มถ่วง ในนิทานฉันเคยถูกใช้หลอกเจ้าหญิง กัดแล้วกรอบ มีทั้งผิวแดงและเขียว',a:['แอปเปิล','แอปเปิ้ล','แอ๊ปเปิ้ล','แอปเปิ้น','ลูกแอปเปิล','apple']},
+ {q:'ฉันตัวใหญ่กว่าบ้านแต่ลอยได้ คนชอบนอนมองแล้วบอกว่าเหมือนกระต่ายบ้าง เหมือนช้างบ้าง วันไหนฉันตัวดำ อย่าลืมพกร่ม',a:['เมฆ','ก้อนเมฆ','เมฆฝน','ปุยเมฆ']},
+ {q:'ฉันไม่มีขาแต่ไปได้ทั้งบนพื้น บนต้นไม้ และในน้ำ พอโตขึ้นก็ถอดเสื้อเก่าทิ้งทั้งตัว ลิ้นสองแฉกของฉันเอาไว้ดมกลิ่น',a:['งู','อสรพิษ','งูเห่า','งูเหลือม']}],
+[{q:'ฉันมักหมดก่อนสิ้นเดือน ตอนมีน้อยคนก็บ่นหา ตอนมีมากคนก็ยังอยากได้อีก ฉันซื้อเตียงนุ่มๆ ให้เธอได้ แต่ซื้อการหลับสนิทให้ไม่ได้',a:['เงินทอง','เงิน','ทอง','เงินๆทองๆ','สมบัติ','ทรัพย์สมบัติ','ทรัพย์สิน','ทรัพย์','ทรัพย์สินเงินทอง','สมบัติเงินทอง','เงินเดือน','ความรวย','ความร่ำรวย']},
+ {q:'ฉันหันหน้าไปมองข้างหลังได้โดยไม่ต้องหันตัว ตอนเธอเข้านอนฉันเพิ่งเริ่มงาน ฉันบินเงียบจนหนูไม่ทันรู้ตัว',a:['นกฮูก','นกเค้าแมว','ฮูก','นกแสก','นกเค้า'],s:'นกฮูก หรือนกเค้าแมว'},
+ {q:'ก่อนงานเลี้ยงฉันเหี่ยวแบน พอมีคนเป่าลมให้ก็กลมป่อง ฉันชอบงานวันเกิดแต่กลัวเข็มหมุด เผลอปล่อยมือเมื่อไรฉันอาจลอยหนีไป',a:['ลูกโป่ง','ลูกโป่งสวรรค์','บอลลูน','โป่ง']},
+ {q:'ฉันตัวเท่ากำปั้น ทำงานตั้งแต่ก่อนเธอเกิดและไม่เคยขอลาหยุด เธอวิ่งฉันก็รีบ เธอหลับฉันก็ช้าลง เจอคนที่แอบชอบทีไรฉันรวนทุกที',a:['หัวใจ','ใจ','ดวงใจ']}],
+[{q:'รากฉันอยู่ในโคลน แต่หยดน้ำกลิ้งบนใบฉันโดยไม่เปียก คนไทยชอบพับกลีบของฉันแล้วถือไปวัด เม็ดของฉันเอาไปทำขนมได้ด้วย',a:['ดอกบัว','บัว','บัวหลวง']},
+ {q:'ตัวฉันมีหนามรอบด้านแต่ข้างในนุ่มหวาน โรงแรมหลายแห่งติดป้ายห้ามพาฉันเข้า คนรักก็รักมาก คนไม่ชอบก็เดินหนีตั้งแต่ได้กลิ่น',a:['ทุเรียน','ทุเรียนหมอนทอง','หมอนทอง']},
+ {q:'ฉันว่ายน้ำเก่งแต่ไม่เคยมีรองเท้าสักคู่ ครึ่งบนเหมือนเธอ ครึ่งล่างเหมือนปลา กะลาสีในนิทานเล่าว่าเสียงเพลงของฉันทำให้เรือหลงทาง',a:['นางเงือก','เงือก','เงือกน้อย','นางเงือกน้อย','เมอร์เมด','ไซเรน']},
+ {q:'เช้าวันจันทร์คนไม่ค่อยอยากมาหาฉัน แต่พอจากกันไปหลายปีกลับคิดถึง ที่นี่มีเสียงออด มีการบ้าน และมีเพื่อนกลุ่มแรกๆ ในชีวิต',a:['โรงเรียน','ห้องเรียน','โรงเรียนประถม','โรงเรียนอนุบาล','โรงเรียนมัธยม']}],
+[{q:'วันฟ้าใสเธอลืมฉันไว้บนรถเมล์ วันฟ้าครึ้มเธอถามหาฉันทั้งบ้าน ฉันยอมเปียกแทนเธอ กลับถึงบ้านแล้วช่วยกางฉันให้แห้งด้วยนะ',a:['ร่ม','ร่มกันฝน','ร่มพับ']},
+ {q:'ให้คนอื่นไปเท่าไรฉันก็ไม่หมด มองไม่เห็นแต่รู้สึกได้ ตอนสมหวังโลกเป็นสีชมพู ตอนผิดหวังเพลงเศร้าก็เพราะขึ้นมาทันที',a:['ความรัก','รัก']},
+ {q:'ตอนใหม่ๆ ฉันตัวสูง ยิ่งทำงานยิ่งเตี้ยลง ไฟดับเมื่อไรคนนึกถึงฉัน งานวันเกิดก็เชิญฉันไปยืนบนเค้ก แล้วเป่าฉันทิ้ง',a:['เทียน','เทียนไข','เทียนวันเกิด','แท่งเทียน']},
+ {q:'มือและเท้าของฉันจับกิ่งไม้ได้คล่องพอกัน เธอทำท่าอะไรฉันก็ชอบทำตาม ถ้าไปเที่ยวลพบุรี ระวังฉันหยิบขนมจากมือเธอนะ',a:['ลิง','ลิงแสม','วานร','เจ้าจ๋อ','จ๋อ']}],
+[{q:'คนปิดจมูกเวลาเดินผ่านฉัน แต่ต้นไม้ดีใจทุกครั้งที่ฉันมา บ้านเดิมของฉันอยู่กับวัวควาย ตากแดดให้แห้งก่อนแล้วค่อยโรยฉันที่โคนต้น',a:['ปุ๋ยคอก','ปุ๋ย','ปุ๋ยอินทรีย์','ปุ๋ยธรรมชาติ','มูลวัว','ขี้วัว','มูลสัตว์','ขี้ควาย','ปุ๋ยขี้วัว']},
+ {q:'ฉันตัวเท่านิ้วก้อยแต่ทำผู้ใหญ่น้ำตาไหลได้ ตอนอ่อนฉันสีเขียว พอแก่ฉันสีแดง แม่ค้าส้มตำจะถามเธอก่อนเสมอว่าเอาฉันกี่เม็ด',a:['พริก','พริกขี้หนู','พริกสด','เม็ดพริก']},
+ {q:'ฉันวาดเส้นหยักบนท้องฟ้าเสร็จในพริบตา แสงของฉันมาถึงก่อน แล้วเสียงดังครืนจึงตามมาทีหลัง ใครอยู่ใต้ต้นไม้สูงตอนฉันมาให้รีบหลบไปในอาคาร',a:['สายฟ้า','ฟ้าผ่า','ฟ้าแลบ','อัสนี']},
+ {q:'ฉันวนรอบโลกทั้งวันทั้งคืน ไม่ใช่ดาวแต่มีคำว่าดาวอยู่ในชื่อ แผนที่ในมือถือรู้ว่าเธออยู่ตรงไหนก็เพราะฉันช่วยบอก',a:['ดาวเทียม','ดาวเทียมจีพีเอส']}],
+[{q:'รอยเท้าหนึ่งรอยเล่าเรื่องให้ฉันฟังได้ทั้งเรื่อง ในหนังฉันมักพกแว่นขยาย ใครโกหกฉันจับพิรุธได้ และฉันไม่ยอมจบงานจนกว่าจะรู้ว่าใครทำ',a:['นักสืบ','ตำรวจ','ยอดนักสืบ','นักสืบเอกชน'],s:'นักสืบ'},
+ {q:'ฉันเป็นวงเล็กๆ ที่ยืดได้หดได้ แม่ค้าใช้ฉันรัดปากถุงแกง เด็กๆ ร้อยฉันเป็นเส้นยาวไว้กระโดด ดึงแรงไปฉันก็ขาดนะ',a:['หนังยาง','ยาง','ยางวง','หนังสติ๊ก','ยางรัด','ยางรัดของ','เชือก','หนังยางรัดของ'],s:'หนังยาง'},
+ {q:'ฉันตกจากฟ้าแต่ไม่มีเสียงเหมือนฝน คนไทยต้องนั่งเครื่องบินไปหาฉัน เด็กๆ ปั้นฉันเป็นตุ๊กตาจมูกแครอต พอแดดอุ่นฉันก็หายไป',a:['หิมะ','เกล็ดหิมะ','ปุยหิมะ']},
+ {q:'ตอนเด็กฉันกินใบไม้ทั้งวันจนคนรำคาญ แล้ววันหนึ่งฉันก็ห่อตัวเงียบๆ ตื่นมาอีกทีใครๆ ก็อยากถ่ายรูปฉันคู่กับดอกไม้',a:['ผีเสื้อ','หนอนผีเสื้อ','ดักแด้'],s:'ผีเสื้อ'}],
+[{q:'ฉันส่ายหน้าทั้งวันแต่ไม่ได้ปฏิเสธใคร คอฉันมีปุ่มให้กดเบอร์หนึ่ง สอง สาม หน้าร้อนทุกคนแย่งกันนั่งตรงหน้าฉัน',a:['พัดลม','พัดลมไฟฟ้า','พัดลมตั้งโต๊ะ']},
+ {q:'ห้องทำงานของฉันร้อนที่สุดในบ้าน ฉันชิมก่อนใครแต่มักได้กินทีหลัง อาวุธคู่มือคือตะหลิว คำชมที่ฉันชอบที่สุดคือจานเปล่า',a:['แม่ครัว','พ่อครัว','เชฟ','คนทำอาหาร','กุ๊ก','คนครัว','แม่'],s:'แม่ครัว หรือพ่อครัว'},
+ {q:'ฉันลูกเล็กผิวเขียว หั่นครึ่งแล้วบีบใส่ต้มยำ แค่นึกถึงรสฉันน้ำลายก็ไหล หน้าแล้งราคาฉันแพงจนแม่ค้าบ่น',a:['มะนาว','ลูกมะนาว','มะนาวเขียว','เลมอน'],s:'มะนาว'},
+ {q:'ฉันมีรูใหญ่สี่รูแต่ไม่ได้ขาด หัวเธอลอดรูหนึ่ง แขนลอดอีกสองรู หน้าหนาวฉันตัวหนา หน้าร้อนฉันตัวบาง และฉันต้องอาบน้ำในเครื่องหมุนๆ',a:['เสื้อ','เสื้อผ้า','เสื้อไหมพรม','เสื้อยืด','เสื้อกันหนาว','เสื้อแขนยาว'],s:'เสื้อ'}]],
+cipher:[
+{give:'CEAT',w:[['ลงมือทำสิ่งที่ยังไม่เคยมี','CREATE'],['พรุ่งนี้ ปีหน้า และต่อจากนั้น','FUTURE'],['ที่ที่มีครู กระดานดำ และเสียงออด','SCHOOL'],['ดาวเคราะห์ที่เราทุกคนอาศัยอยู่','WORLD'],['คนที่รอเรากลับบ้าน','FAMILY'],['ยืดอกได้เพราะทำสำเร็จ','PROUD']],s:'CREATE HOPE FOR YOUR FUTURE',t:'สร้างความหวังให้วันข้างหน้าของตัวเอง'},
+{give:'IGHRD',w:[['สิ่งที่ลอดผ้าม่านมาปลุกเรา','SUNLIGHT'],['วางงานลงแล้วเอนหลัง','REST'],['ไม่มีใครทะเลาะกับใคร','PEACE'],['นับหนึ่ง','BEGIN'],['นุ่มนวล ไม่ใช้แรง','GENTLE'],['ถัดจากวันนี้ไปหนึ่งวัน','TOMORROW']],s:'REST AND BREATHE TOMORROW CAN BLOOM',t:'พักแล้วหายใจลึกๆ พรุ่งนี้ยังเบ่งบานได้'},
+{give:'YNFRK',w:[['ยังไม่แก่','YOUNG'],['คนที่ส่งของขวัญนี้ให้เธอ','FRIEND'],['คำที่มาก่อน New Year','HAPPY'],['ไม่แม้แต่ครั้งเดียว','NEVER'],['หัวไว คิดเก่ง','CLEVER'],['วิชาที่พาย้อนอดีต','HISTORY']],s:'STAY KIND TO YOUR YOUNG HEART',t:'ใจดีกับหัวใจที่ยังเติบโตของตัวเองเสมอ'},
+{give:'NOWCYU',w:[['ช่วยคนอื่นโดยไม่หวังอะไรตอบแทน','KINDNESS'],['ต้นไม้และเด็กๆ ทำสิ่งนี้ทุกวัน','GROW'],['ไม่มีอะไรน่ากังวล','SAFE'],['กดสวิตช์แล้วมันก็มา','LIGHT'],['ที่ที่ถอดรองเท้าแล้วโล่งใจ','HOME'],['สิ่งที่แผลค่อยๆ ทำเมื่อเวลาผ่านไป','HEAL']],s:'KINDNESS CAN HEAL AND LIGHT YOUR HOME',t:'ความใจดีช่วยเยียวยา และทำให้บ้านของเธอสว่างขึ้น'},
+{give:'WTHSUC',w:[['คุ้มค่าที่จะลงแรง','WORTH'],['ตรงข้ามกับมืดหม่น','BRIGHT'],['สิ่งที่มาเยี่ยมตอนหลับ','DREAM'],['นกมีสองข้าง เครื่องบินก็มี','WING'],['สิ่งที่ว่าวทำเมื่อลมดี','FLY'],['ช่วงที่ไก่เริ่มขัน','DAWN']],s:'YOUR DREAMS CAN FLY AT DAWN',t:'ความฝันของเธอออกบินได้ตั้งแต่ฟ้าสาง'},
+{give:'MUGLYF',w:[['สิ่งที่ดังออกมาจากหูฟัง','MUSIC'],['จ้าจนต้องหรี่ตา','BRIGHT'],['เวลาเป็นหวัด สิ่งนี้มักแหบ','VOICE'],['เต้นอยู่ในอกข้างซ้าย','HEART'],['สิ่งที่ดวงดาวทำตอนกลางคืน','SHINE'],['ปักบนเค้กแล้วอธิษฐาน','CANDLE']],s:'LET YOUR HEART SHINE SOFTLY',t:'ให้หัวใจของเธอได้ส่องแสงอย่างนุ่มนวล'},
+{give:'NREMIV',w:[['ขึ้นทางตะวันออกทุกเช้า','SUN'],['ออกจากบ้านไปไกลๆ พร้อมกระเป๋า','JOURNEY'],['ทำแบบนี้เมื่อได้ฟังเรื่องตลก','LAUGH'],['ทะเลในวันไม่มีคลื่น','CALM'],['ที่ให้หลบฝนหลบพายุ','SHELTER'],['สิ่งที่วัดได้จากรอยขีดความสูงข้างประตู','GROWTH']],s:'EVERY JOURNEY STARTS WITH COURAGE',t:'ทุกการเดินทางเริ่มต้นด้วยความกล้า'},
+{give:'DISLFBHUW',w:[['เจอสิ่งที่ไม่เคยมีใครเจอ','DISCOVER'],['ผิวหรือรอยยิ้มที่ดูมีออร่า','RADIANT'],['ผ้าห่มหนาๆ กับโกโก้ร้อน ให้ความรู้สึกนี้','COZY'],['สิ่งที่ตั้งไว้ในใจก่อนลงมือ','INTENT'],['หมดเมื่อไรก็อยากนอนเมื่อนั้น','ENERGY'],['ท้องฟ้าที่ไม่มีเมฆเลย','CLEAR']],s:'FOLLOW YOUR BRIGHT ENERGY',t:'เดินตามพลังที่สดใสในตัวเธอ'},
+{give:'WDICUP',w:[['ตรงข้ามกับถอยหลัง','FORWARD'],['ผักที่เพิ่งเก็บจากสวน','FRESH'],['จุดไฟในใจคนอื่น','INSPIRE'],['ขำเบาๆ อยู่คนเดียว','CHUCKLE'],['บอกให้อีกคนวางใจว่าไม่มีอะไรต้องห่วง','ASSURE'],['ปิดแล้วเปิดเครื่องใหม่','RESTART']],s:'LOOK FORWARD WITH HOPEFUL HEART',t:'มองไปข้างหน้าด้วยหัวใจที่เต็มไปด้วยความหวัง'}],
+case:[
+{t:'แมวขโมยปลาทู',kind:'rooms',story:'แมวจอมซนคาบปลาทูวิ่งเข้าตึก 4 ชั้น ชั้นละ 3 ห้อง ยาม A B C และ D ออกเดินตรวจคนละเส้นทาง แมวเลือกซ่อนในห้องเดียวที่ไม่มียามคนไหนแวะเลย',
+ clues:['ยามแต่ละคนตรวจคนละ 5 ห้องไม่ซ้ำห้อง โดย A B และ D จะย้ายไปห้องที่ติดกันเท่านั้น (ซ้าย ขวา บน หรือล่าง)','<b>A</b> เริ่มที่ชั้น 4 แล้วลงไปห้องที่อยู่ข้างล่างพอดี และไปจบที่ชั้น 2 ฝั่งตะวันออก','<b>B</b> เริ่มที่ชั้น 3 ฝั่งตะวันตก จบที่ชั้น 3 ฝั่งตะวันออก และตรวจอยู่แค่ 2 ชั้น','<b>C</b> เริ่มที่ชั้น 1 ฝั่งตะวันตก ต่อด้วยห้องถัดไปทางขวา แล้วขึ้นไปตรวจชั้น 2 ครบทุกห้อง','<b>D</b> คนเดียวที่เดินครบทั้ง 4 ชั้น และอยู่ชั้น 1 ซึ่งเป็นชั้นสุดท้ายนานกว่าชั้นอื่น','มีห้องเดียวในตึกที่ยามแวะตรวจถึง 3 คน','<b>B</b> ไม่เคยตรวจห้องเดียวกับ <b>C</b> แต่ตรวจห้องเดียวกับ <b>A</b> ถึง 4 ห้อง','<b>C</b> กับ <b>D</b> ตรวจห้องเดียวกัน 2 ห้อง แต่ห้องสุดท้ายของ <b>D</b> เป็นห้องที่ <b>C</b> ไม่ได้ตรวจ','มีหนึ่งชั้นที่ <b>A</b> ตรวจครบทุกห้อง และ <b>C</b> ไม่เคยขึ้นไปชั้นนั้น'],
+ ask:'แมวซ่อนอยู่ห้องไหน',opts:[4,3,2,1].flatMap(f=>['ตะวันตก','ตรงกลาง','ตะวันออก'].map(s=>`ชั้น ${f} ${s}`)),ans:'ชั้น 4 ตะวันออก',
+ why:['A: ชั้น 4 ตะวันตก แล้วตรวจชั้น 3 ครบทุกห้อง จบที่ชั้น 2 ตะวันออก','B: ชั้น 3 ครบทุกห้อง กับชั้น 4 ตะวันตกและตรงกลาง','C: ชั้น 1 ตะวันตกและตรงกลาง กับชั้น 2 ครบทุกห้อง','D: ห้องตรงกลางตั้งแต่ชั้น 4 ถึงชั้น 1 แล้วจบที่ชั้น 1 ตะวันออก']},
+{t:'ผังครอบครัวตระกูลสม',kind:'tree',story:'คุณครูให้สมพรทำผังครอบครัว บ้านนี้มี 11 คนกับแมวอีก 1 ตัว และทุกชื่อขึ้นต้นด้วยคำว่าสม ช่วยสมพรใส่ชื่อให้ถูกช่องที',
+ names:'สมศักดิ์ สมบัติ สมชาย สมพงษ์ สมยศ สมรักษ์ สมใจ สมพร สมศรี สมฤดี สมทรง สมพิศ'.split(' '),
+ clues:['ผู้ชายคือ สมศักดิ์ สมบัติ สมชาย สมพงษ์ สมยศ และสมรักษ์','ผู้หญิงคือ สมใจ สมพร สมศรี สมฤดี สมทรง และสมพิศ (นับแมวตัวเมียด้วย)','<b>สมพร</b>เป็นหนึ่งในพี่น้อง 3 คน','<b>สมบัติ</b>เป็นเขยของบ้าน แต่งงานกับลูกสาวคนโต','<b>สมศรี</b>ปลื้มใจที่ลูกทั้ง 3 คนโตเป็นผู้ใหญ่และตั้งตัวได้แล้ว','<b>สมศักดิ์</b>ช่วยดูแลน้องเล็กๆ ของเขาอีก 2 คน','<b>สมฤดี</b>อายุมากกว่า<b>สมพิศ</b> แต่ลูกของเธออายุเท่ากับลูกคนสุดท้องของสมพิศ','<b>สมพงษ์</b>กลัวลูกสาวคนกลางจะเหงา โชคดีที่เธอมีแมวอยู่เป็นเพื่อน','<b>สมชาย</b>เป็นลูกคนสุดท้องของบ้าน แต่ดูแลทุกคนเก่งที่สุด','<b>สมรักษ์</b>กับ<b>สมยศ</b>อายุเท่ากันและสนิทกันมาก จนพี่ๆ ของสมยศรักสมรักษ์เหมือนน้องแท้ๆ','<b>สมใจ</b>ต้องเดินทางไปทำงานต่างเมืองบ่อยๆ'],
+ slots:{gp:['ปู่/ตา','สมพงษ์'],gm:['ย่า/ยาย','สมศรี'],h1:['ลูกเขย','สมบัติ'],d1:['ลูกสาวคนโต','สมฤดี'],k1:['ลูกของทั้งคู่','สมรักษ์'],d2:['ลูกสาวคนกลาง','สมใจ'],cat:['แมว','สมทรง'],s3:['ลูกชายคนเล็ก','สมชาย'],w3:['ลูกสะใภ้','สมพิศ'],a:['ลูกคนที่ 1','สมศักดิ์'],b:['ลูกคนที่ 2','สมพร'],c:['ลูกคนที่ 3','สมยศ']},
+ why:['สมพงษ์กับสมศรีมีลูก 3 คน คือสมฤดี สมใจ และสมชาย','สมฤดีแต่งงานกับสมบัติ มีลูกคือสมรักษ์','สมใจอยู่กับแมวชื่อสมทรง','สมชายแต่งงานกับสมพิศ มีลูกคือสมศักดิ์ สมพร และสมยศ ตามลำดับ']},
+{t:'แจกันหายในคฤหาสน์',kind:'table',story:'กลางดึกคืนส่งท้ายปี แจกันโบราณหายไปจากชั้นสองของคฤหาสน์ ที่ขอบหน้าต่างมีรอยเสียดสี แปลว่าคนร้ายผูกแจกันแล้วหย่อนลงไปข้างล่าง คืนนั้นมีแขก 4 คน มาคนละเวลาและพกของมาคนละอย่าง',
+ rows:['22.15 น.','22.30 น.','22.45 น.','23.00 น.'],cols:[['ชื่อ',['บัญชา','จรินทร์','ดนัย','อนันต์']],['อาชีพ',['ครูฝึกสุนัข','ทนาย','คนสวน','หมอ']],['ของที่พก',['ไม้กอล์ฟ','กรรไกร','ยาฉีดแมลง','เชือก']]],
+ clues:['<b>ทนาย</b>มาถึงก่อน<b>หมอ</b> และหมอมาถึงก่อน<b>คนสวน</b>','คนพก<b>กรรไกร</b>มาหลังคนพก<b>ยาฉีดแมลง</b> 15 นาที','<b>ดนัย</b>ไม่ใช่แขกคนแรก และไม่ได้พกอุปกรณ์กีฬา','<b>บัญชา</b>มีอาชีพรักษาคนไข้ และมาหลัง<b>อนันต์</b> 15 นาที','<b>ครูฝึกสุนัข</b>ไม่ได้พก<b>ไม้กอล์ฟ</b>','แขกที่มาตอน <b>23.00 น.</b> ไม่ใช่คนสวน และไม่ใช่ดนัย','แขกคนสุดท้ายพกของที่ตรงกับร่องรอยบนขอบหน้าต่าง','คนพก<b>ยาฉีดแมลง</b>มาถึงตอน <b>22.30 น.</b>'],
+ ask:'ใครเอาแจกันไป',opts:['บัญชา','จรินทร์','ดนัย','อนันต์'],ans:'จรินทร์',
+ why:['22.15 น. อนันต์ ทนาย พกไม้กอล์ฟ','22.30 น. บัญชา หมอ พกยาฉีดแมลง','22.45 น. ดนัย คนสวน พกกรรไกร','23.00 น. จรินทร์ ครูฝึกสุนัข พกเชือก']},
+{t:'กระดาษคะแนนเปียกฝน',kind:'score',story:'คุณครูทำกระดาษคะแนนสอบของกอหญ้า ขวัญตา และคะน้าเปียกฝนจนตัวเลขเลือน เหลือแต่สิ่งที่ครูจำได้ ช่วยครูเติมคะแนนกลับให้ครบทุกช่อง',
+ rows:['กอหญ้า','ขวัญตา','คะน้า'],cols:['ไทย','คณิต','วิทย์','อังกฤษ','สังคม'],sol:[[88,90,94,53,68],[58,75,88,98,75],[60,77,83,70,86]],
+ clues:['ทุกวิชาเต็ม 100 คะแนน และต้องได้ 60 จึงจะผ่าน','วิชาไทย <b>คะน้า</b>ผ่านแบบพอดีเป๊ะ ส่วน<b>ขวัญตา</b>ได้น้อยกว่าคะน้า 2 คะแนน','<b>ขวัญตา</b>พลาดคะแนนเต็มวิชาอังกฤษไปแค่ 2 คะแนน และได้วิทย์น้อยกว่าอังกฤษของตัวเอง 10 คะแนน','<b>กอหญ้า</b>ได้วิทย์มากกว่าคณิตของตัวเอง 4 คะแนน','วิชาสังคม <b>กอหญ้า</b>ได้เกินเกณฑ์ผ่าน 8 คะแนน ถ้าสลับเลขสองหลักของกอหญ้าจะได้คะแนนสังคมของ<b>คะน้า</b>','<b>คะน้า</b>ได้อังกฤษมากกว่าไทยของตัวเอง 10 คะแนน และได้คณิตมากกว่าไทยของตัวเอง 17 คะแนน','คะแนนไทยของ<b>กอหญ้า</b>เท่ากับคะแนนวิทย์ของ<b>ขวัญตา</b> และกอหญ้าได้คณิตมากกว่าไทยของตัวเอง 2 คะแนน','<b>ขวัญตา</b>ได้คณิตกับสังคมเท่ากัน คือมากกว่าอังกฤษของ<b>คะน้า</b> 5 คะแนน','<b>กอหญ้า</b>ขาดอีก 7 คะแนนถึงจะผ่านวิชาอังกฤษ และคะแนนนั้นน้อยกว่าวิทย์ของ<b>คะน้า</b> 30 คะแนน']},
+{t:'มื้อเย็นของเพื่อนสี่คน',kind:'table',story:'A B C และ D นัดกินมื้อเย็นส่งท้ายปี แต่ละคนสั่งอาหาร ของหวาน ผลไม้ และเครื่องดื่มอย่างละหนึ่ง ไม่มีใครสั่งซ้ำกันเลย พนักงานทำใบสั่งปนกันหมด ช่วยจับคู่ให้ถูกที',
+ rows:['A','B','C','D'],cols:[['อาหาร',['ซูชิ','พาสต้า','ต้มยำกุ้ง','ส้มตำ']],['ของหวาน',['มาการอง','ข้าวเหนียวมะม่วง','พุดดิ้ง','ชีสเค้ก']],['ผลไม้',['ทุเรียน','ส้ม','ลิ้นจี่','มะพร้าว']],['เครื่องดื่ม',['กาแฟ','ชานมไข่มุก','ชาไทย','เบียร์']]],
+ sol:[['ต้มยำกุ้ง','ข้าวเหนียวมะม่วง','มะพร้าว','ชาไทย'],['ซูชิ','พุดดิ้ง','ส้ม','เบียร์'],['พาสต้า','ชีสเค้ก','ลิ้นจี่','กาแฟ'],['ส้มตำ','มาการอง','ทุเรียน','ชานมไข่มุก']],
+ clues:['คนสั่ง<b>ต้มยำกุ้ง</b>ไม่ได้สั่งทั้ง<b>ชีสเค้ก</b>และ<b>ส้ม</b>','คนสั่ง<b>ส้มตำ</b>ไม่ได้ดื่ม<b>เบียร์</b>','<b>ชีสเค้ก</b>กับ<b>ลิ้นจี่</b>เป็นของคนเดียวกัน','ผลไม้ของ <b>D</b> ส่งกลิ่นแรงไปทั้งโต๊ะ','คนที่สั่งอาหารไทยมีแค่ <b>A</b> กับ <b>D</b>','<b>ชาไทย</b>กับ<b>ต้มยำกุ้ง</b>อยู่ในใบสั่งเดียวกัน','<b>A</b> กับ <b>C</b> ไม่ดื่มแอลกอฮอล์','คนดื่ม<b>กาแฟ</b>กิน<b>พาสต้า</b> แต่ไม่ได้สั่ง<b>ส้ม</b>','คนสั่ง<b>มาการอง</b>เลือกเครื่องดื่มรสหวาน','คนสั่ง<b>ข้าวเหนียวมะม่วง</b>ไม่ได้สั่ง<b>ซูชิ</b>','คนสั่ง<b>มะพร้าว</b>ไม่ได้สั่ง<b>พุดดิ้ง</b>และ<b>มาการอง</b>','คนสั่ง<b>ทุเรียน</b>ดื่ม<b>ชานมไข่มุก</b>']},
+{t:'แผนที่เมืองที่ถูกลบ',kind:'map',story:'แผนที่เมืองเล็กๆ ริมแม่น้ำถูกน้ำหกใส่จนชื่อหายหมด เหลือแต่คำบอกเล่าของคนในเมือง ช่วยใส่ชื่อสถานที่ทั้ง 16 แห่งกลับลงแผนที่',
+ sol:[['บ้านพิมพา','วัด','โรงพยาบาล','ร้านขายยา'],['ธนาคาร','ร้านสะดวกซื้อ','บ้านภูผา','บ้านจันทร์เจ้า'],['บ้านก้องภพ','โรงเรียน','ร้านตัดผม','สถานีตำรวจ'],['บ้านมนตรี','บ้านอิงฟ้า','ภัตตาคาร','ร้านเสื้อผ้า']],
+ clues:['<b>โรงพยาบาล</b>กับ<b>วัด</b>อยู่ติดกัน ในแถวเหนือสุดของเมือง','<b>บ้านมนตรี</b>อยู่ริมแม่น้ำ ตรงมุมตะวันตกเฉียงใต้ของเมือง มีเพื่อนเก่าอยู่บ้านฝั่งตรงข้ามถนน','<b>ร้านสะดวกซื้อ</b>อยู่ตรงกลางระหว่าง<b>ธนาคาร</b>กับ<b>บ้านภูผา</b>','<b>บ้านจันทร์เจ้า</b>อยู่หัวมุมถนน ทางเหนือคือ<b>ร้านขายยา</b> ทางตะวันตกคือ<b>บ้านภูผา</b>','<b>บ้านพิมพา</b>อยู่แถวเดียวกับ<b>โรงพยาบาล</b> แต่บ้านพิมพาติดถนนเส้นเดียว ส่วนโรงพยาบาลติดถนนสองเส้น','<b>โรงเรียน</b>อยู่ตรงข้ามถนนกับ<b>บ้านอิงฟ้า</b> และอยู่ตรงกลางระหว่าง<b>บ้านก้องภพ</b>กับ<b>ร้านตัดผม</b>','<b>ภัตตาคาร</b>อยู่เยื้องไปทางตะวันตกเฉียงใต้ของ<b>สถานีตำรวจ</b> และติดกับ<b>บ้านอิงฟ้า</b>','<b>สถานีตำรวจ</b>อยู่ฝั่งตะวันออกของเมือง ถัดขึ้นไปทางเหนือคือ<b>บ้านจันทร์เจ้า</b>','<b>ร้านตัดผม</b>อยู่เยื้องไปทางตะวันตกเฉียงเหนือของ<b>ร้านเสื้อผ้า</b>']},
+{t:'ป้ายกระเป๋าสลับกัน',kind:'table',story:'ที่สถานีรถไฟ ป้ายกระเป๋าของผู้โดยสาร 4 คนหลุดปนกัน เจ้าหน้าที่จำได้แค่หน้าตาของแต่ละคนกับน้ำหนักกระเป๋า ช่วยจับคู่ข้อมูลให้ครบ',
+ rows:['โรส','ลิลลี่','เดซี่','จัสมิน'],cols:[['ทรงผม',['สั้นตรง','ยาวตรง','หยิก','ถักเปีย']],['สีผม',['ทอง','น้ำตาล','ดำ','แดง']],['สีตา',['เขียว','ฟ้า','ดำ','น้ำตาล']],['ส่วนสูง',['158 ซม.','165 ซม.','168 ซม.','170 ซม.']],['กระเป๋า',['5 กก.','8 กก.','11 กก.','23 กก.']]],
+ sol:[['หยิก','น้ำตาล','ฟ้า','170 ซม.','11 กก.'],['ถักเปีย','ทอง','ดำ','165 ซม.','5 กก.'],['สั้นตรง','แดง','น้ำตาล','158 ซม.','8 กก.'],['ยาวตรง','ดำ','เขียว','168 ซม.','23 กก.']],
+ clues:['คน<b>ตาสีเขียว</b>ถือกระเป๋าหนักที่สุด ส่วนคน<b>ผมสีทอง</b>ถือใบเบาที่สุด','<b>จัสมิน</b>ผมสีดำ และไม่ได้ผมหยิกหรือถักเปีย','คน<b>ผมสีน้ำตาล</b>ตัวสูงที่สุด และตาไม่ใช่สีเขียว','กระเป๋าของ<b>โรส</b>หนัก 11 กก. และผมของเธอไม่ตรง','สีตาของ<b>เดซี่</b>เป็นสีเดียวกับสีผมของ<b>โรส</b> และเดซี่ไม่ได้ผมสีทอง','<b>ลิลลี่</b>สูงกว่า<b>เดซี่</b> แต่เตี้ยกว่า<b>จัสมิน</b>','คนสูง <b>168 ซม.</b> ไว้ผมยาวตรง','<b>เดซี่</b>ตัวเล็กที่สุด แต่กระเป๋าของเธอไม่ใช่ใบหนักที่สุดหรือเบาที่สุด','<b>โรส</b>ผมสีน้ำตาล แต่ตาเป็นสีอื่น','คน<b>ถักเปีย</b>มีผมสีทองและตาสีดำ']},
+{t:'เกมแอบหยิบของเพื่อน',kind:'table',story:'คืนปาร์ตี้ เพื่อน 5 คนเล่นเกมแอบเข้าบ้านกันแล้วหยิบของออกมาคนละชิ้น ทุกบ้านโดนหยิบบ้านละครั้ง แต่ละคนกลับด้วยวิธีไม่ซ้ำกัน และมีพยานเห็นไม่ซ้ำกัน ถึงเวลาคืนของแล้ว ช่วยหาทีว่าใครหยิบอะไรของใครไป',
+ rows:['จอห์น','คริส','ไรอัน','เฮนรี','นาธาน'],cols:[['ของที่หยิบ',['แหวน','กล้อง','ภาพวาด','นาฬิกา','แสตมป์']],['เจ้าของ',['จอห์น','คริส','ไรอัน','เฮนรี','นาธาน']],['กลับด้วย',['รถตู้','แท็กซี่','เดินเท้า','จักรยาน','มอเตอร์ไซค์']],['พยาน',['รปภ.','แม่บ้าน','คนส่งของ','เพื่อนบ้าน','กล้องวงจรปิด']]],
+ sol:[['นาฬิกา','คริส','แท็กซี่','เพื่อนบ้าน'],['ภาพวาด','เฮนรี','จักรยาน','คนส่งของ'],['กล้อง','นาธาน','รถตู้','รปภ.'],['แหวน','จอห์น','มอเตอร์ไซค์','แม่บ้าน'],['แสตมป์','ไรอัน','เดินเท้า','กล้องวงจรปิด']],
+ clues:['<b>แม่บ้าน</b>บอกว่าคนที่เธอเห็นไม่ได้ขึ้น<b>แท็กซี่</b>หรือ<b>รถตู้</b>','คนที่เข้าบ้าน<b>นาธาน</b>กลับด้วย<b>รถตู้</b>','<b>กล้อง</b>ไปกับ<b>รถตู้</b> ส่วน<b>แหวน</b>ไปกับ<b>มอเตอร์ไซค์</b>','<b>คนส่งของ</b>เห็นคนปั่น<b>จักรยาน</b>หอบ<b>ภาพวาด</b>ไป','<b>ไรอัน</b>กับเพื่อนอีกคนหยิบของจากบ้านของกันและกัน','<b>กล้องวงจรปิด</b>จับภาพคน<b>เดินเท้า</b>ถือ<b>แสตมป์</b>ไว้ได้','<b>จอห์น</b>หยิบของจากบ้าน<b>คริส</b> ส่วนคริสได้<b>ภาพวาด</b>จากบ้านคนอื่น','<b>เฮนรี</b>หยิบ<b>แหวน</b>ของคนที่ไปหยิบ<b>นาฬิกา</b>มา และเขาไม่ได้ปั่นจักรยานหรือเดินกลับ','<b>เพื่อนบ้าน</b>ของคริสเห็นคนขึ้น<b>แท็กซี่</b>ออกจากบ้านคริส']},
+{t:'ผังที่นั่งงานปีใหม่',kind:'web',story:'เจ้าภาพกำลังจัดที่นั่งให้แขก 10 คน แต่แขกกลุ่มนี้มีเรื่องราวกันซับซ้อน ถ้าจัดผิดงานล่มแน่ ช่วยโยงความสัมพันธ์ให้ครบทั้ง 18 เส้น',
+ people:['ต้น','วิน','มาร์ค','เฟิร์น','ฝ้าย','แนน','พลอย','โอ๊ต','กวาง','บอย'],
+ rel:[['พี่น้อง','#2d8a4e','','ต้น-บอย โอ๊ต-มาร์ค เฟิร์น-พลอย'],['เพื่อน','#2f7fd1','','แนน-พลอย แนน-เฟิร์น ต้น-วิน ฝ้าย-กวาง บอย-โอ๊ต'],['คนรัก','#e0306a','','ต้น-ฝ้าย มาร์ค-เฟิร์น บอย-กวาง'],['แฟนเก่า','#e0306a','7 6','วิน-ฝ้าย ต้น-พลอย'],['แอบชอบ','#d98200','1 7','โอ๊ต-พลอย แนน-วิน'],['ไม่ถูกกัน','#2b1b3d','','มาร์ค-ต้น โอ๊ต-ฝ้าย บอย-วิน']],
+ clues:['ผู้ชายคือ บอย มาร์ค วิน โอ๊ต และต้น ผู้หญิงคือ แนน กวาง ฝ้าย เฟิร์น และพลอย','ในกลุ่มผู้ชายมีพี่น้องกัน 2 คู่ และ<b>วิน</b>ไม่ได้อยู่ในคู่ไหนเลย','<b>ต้น</b>คบอยู่กับแฟนเก่าของเพื่อนซี้ตัวเอง','แฟนของ<b>เฟิร์น</b>มีพี่ชายที่ไม่ถูกกับ<b>ฝ้าย</b>','<b>บอย</b>เป็นเพื่อนสนิทกับ<b>โอ๊ต</b> แต่ไม่ถูกกับเพื่อนซี้ของพี่ชายตัวเอง','<b>แนน</b>เป็นเพื่อนกับสาวสองคนที่เป็นพี่น้องกัน และแอบชอบแฟนเก่าของ<b>ฝ้าย</b>','ผู้หญิงที่<b>โอ๊ต</b>ไม่ถูกด้วยเคยคบกับ<b>วิน</b> และตอนนี้คบกับพี่ชายของ<b>บอย</b>','<b>มาร์ค</b>คบกับพี่สาวของ<b>พลอย</b> ส่วนพี่ชายของมาร์คก็แอบชอบพลอย','<b>ฝ้าย</b>กับ<b>กวาง</b>เป็นเพื่อนสนิทกัน และแฟนของทั้งสองคนเป็นพี่น้องกัน','<b>มาร์ค</b>ไม่ถูกกับพี่ชายของ<b>บอย</b> เพราะเขาคบกับคนที่พี่ชายของมาร์คไม่ถูกด้วย','แฟนเก่าของ<b>ต้น</b>เป็นน้องสาวของ<b>เฟิร์น</b>','คู่รักทุกคู่เป็นชายกับหญิง'],
+ why:['พี่น้อง: ต้น กับ บอย, โอ๊ต กับ มาร์ค, เฟิร์น กับ พลอย','เพื่อน: แนน กับ พลอย, แนน กับ เฟิร์น, ต้น กับ วิน, ฝ้าย กับ กวาง, บอย กับ โอ๊ต','คนรัก: ต้น กับ ฝ้าย, มาร์ค กับ เฟิร์น, บอย กับ กวาง','แฟนเก่า: วิน กับ ฝ้าย, ต้น กับ พลอย','แอบชอบ: โอ๊ต แอบชอบ พลอย, แนน แอบชอบ วิน','ไม่ถูกกัน: มาร์ค กับ ต้น, โอ๊ต กับ ฝ้าย, บอย กับ วิน']}]};
+const GM=[{k:'riddle',n:'ถอดรหัสความนัย',m:5,f:'#c9432b',d:'อ่านคำใบ้แล้วทายว่าฉันคืออะไร'},{k:'cipher',n:'ถอดรหัสข้อความปริศนา',m:10,f:'#3b1f56',d:'เปลี่ยนสัญลักษณ์เป็นตัวอักษร แล้วอ่านข้อความลับ'},{k:'case',n:'แกะรอยปริศนาหาความจริง',m:15,f:'#0f5e63',d:'ใช้เบาะแสทีละข้อจนเหลือคำตอบเดียว'}];
+const fresh=()=>({gift:0,g:0,sets:[0,0,0],ms:[0,0,0],done:['','',''],inp:[{},{},{}],ok:{}});
+let S=fresh(),sel=-1;
+const KEY='som-puzzle-'+SETS.case.length,cnt=t=>SETS[GM[t].k].length,cur=()=>SETS[GM[S.g].k][S.sets[S.g]];
+/* กล่องของขวัญ 1-8: เมื่อมีครบ 9 SET ทุกคนจะได้ไม่ซ้ำกันในทุกเกม */
+const deal=n=>{S=fresh();S.gift=n;S.sets=[0,1,2].map(t=>n?((n-1)*[1,2,4][t]+[0,3,7][t])%cnt(t):Math.floor(Math.random()*cnt(t)))};
+const giftNo=()=>+(location.hash.match(/^#gift-([1-8])$/)||[])[1]||0;
+const load=s=>{if(!s)try{s=JSON.parse(localStorage.getItem(KEY))}catch{}const n=giftNo();if(s?.sets&&(!n||s.gift==n)&&s.sets.every((x,t)=>x<cnt(t)))S=s;else deal(n)};
+save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+addEventListener('hashchange',()=>{const n=giftNo();if(n&&n!=S.gift){deal(n);at=0;ans=[];view('toon')}else if(location.hash=='#sets')view('hub')});
+
+const hub=()=>{const pick=location.hash=='#sets',began=S.ms.some(x=>x)||S.done[0];
+ $('list').innerHTML=GM.map((g,t)=>`<article><h3>${g.n}</h3><b>${S.done[t]?'ผ่านแล้ว':'SET '+(S.sets[t]+1)}</b><p>${g.d}</p>${pick?`<p><select id="pick${t}" data-pick="${t}" aria-label="เลือก SET">${SETS[g.k].map((_,i)=>`<option value="${i}"${i==S.sets[t]?' selected':''}>SET ${i+1}</option>`).join('')}</select></p>`:''}</article>`).join('');
+ $('start').textContent=began?'เล่นต่อ':'เริ่มไขปริศนา'};
+$('list').onchange=e=>{const t=+e.target.dataset.pick,sets=[...S.sets];sets[t]=+e.target.value;const n=S.gift;S=fresh();S.gift=n;S.sets=sets;save();hub()};
+$('start').onclick=()=>view(S.g>2?'end':'play');
+$('toplay').onclick=()=>view(S.g>2?'end':'hub');
+
+const ic=['<circle cx="12" cy="12" r="8" fill="currentColor"/>','<circle cx="12" cy="12" r="8"/>','<path d="M5 5h14v14H5z"/>','<path d="M12 4l9 16H3z"/>','<path d="M12 2l8 10-8 10-8-10z" fill="currentColor"/>','<path d="M12 2l3 7 7 .6-5.400 4.700 1.700 7.200L12 17.500 5.700 21.500l1.700-7.200L2 9.600 9 9z" fill="currentColor"/>','<path d="M12 21C3 14 2 10 4 6.500S11 4 12 8c1-4 6-5 8-1.500S21 14 12 21z" fill="currentColor"/>','<path d="M17 3a9 9 0 1 0 0 18A11 11 0 0 1 17 3z"/>','<circle cx="12" cy="12" r="4"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4M4.500 4.500l2.500 2.500M17 17l2.500 2.500M4.500 19.500L7 17M17 7l2.500-2.500"/>','<path d="M6 19a4.500 4.500 0 0 1 0-9 6 6 0 0 1 11.500-1A5 5 0 0 1 18 19z"/>','<path d="M12 2c5 7 7 9 7 13a7 7 0 0 1-14 0c0-4 2-6 7-13z" fill="currentColor"/>','<path d="M4 20C3 8 10 3 21 3c0 11-5 18-17 17zM4 20L14 10"/>','<path d="M14 2L4 14h7l-2 8 11-13h-7z" fill="currentColor"/>','<circle cx="12" cy="12" r="2.500" fill="currentColor"/><circle cx="12" cy="5.500" r="3.300"/><circle cx="18.500" cy="12" r="3.300"/><circle cx="12" cy="18.500" r="3.300"/><circle cx="5.500" cy="12" r="3.300"/>','<path d="M12 3v18M3 12h18" stroke-width="5"/>','<path d="M4 4l16 16M20 4L4 20" stroke-width="4"/>','<path d="M2 8q5-6 10 0t10 0M2 17q5-6 10 0t10 0"/>','<path d="M5 22V3h15l-4 5 4 5H5"/>','<path d="M3 11l9-8 9 8v10H3zM10 21v-6h4v6"/>','<path d="M2 12a10 9 0 0 1 20 0zM12 12v7a2.500 2.500 0 0 0 5 0"/>','<path d="M2 12q7-9 14 0l6-5v10l-6-5q-7 9-14 0z"/>','<path d="M5 2h14M5 22h14M7 2c0 7 10 13 10 20M17 2c0 7-10 13-10 20"/>','<path d="M12 21V4M5 11l7-8 7 8" stroke-width="3.500"/>','<path d="M4 4h16v16H4zM4 4l16 16"/>'];
+const sym=i=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ic[i]}</svg>`;
+const codes=c=>{const L=[...new Set((c.w.map(x=>x[1]).join('')+c.s).replace(/[^A-Z]/g,''))].sort(),o={};L.forEach((l,i)=>o[l]=(i*7+S.sets[1]*5+3)%ic.length);return o};
+const norm=t=>t.normalize('NFC').toLowerCase().replace(/ํา/g,'ำ').replace(/[\s.,!?"'“”\u200b\u0e47-\u0e4e]/g,'').replace(/^(คือ|ฉันคือ|เธอคือ)/,'');
+
+const draw={
+ riddle(c){$('gb').innerHTML=c.map((x,i)=>`<article class="rid"><p>${x.q}</p><input id="r${i}" data-r="${i}" aria-label="คำตอบข้อ ${i+1}" placeholder="ฉันคือ..." autocomplete="off" maxlength="40"><p class="fb" id="f${i}"></p></article>`).join('');c.forEach((x,i)=>{$('r'+i).value=S.inp[0][i]||'';if(S.ok[i])good(i)})},
+ cipher(c){const o=codes(c),cell=l=>`<button class="cell${c.give.includes(l)?' giv':''}" data-s="${o[l]}" aria-label="สัญลักษณ์ ${o[l]+1}"><b></b>${sym(o[l])}</button>`,word=w=>`<div class="cells">${[...w].map(cell).join('')}</div>`;
+  for(const l of c.give)S.inp[1][o[l]]=l;
+  $('gb').innerHTML=`<article><h3>แตะสัญลักษณ์ แล้วเลือกตัวอักษร</h3><p>สัญลักษณ์เดียวกันคือตัวอักษรเดียวกันเสมอ ตัวที่พื้นสีเทาคือคำใบ้</p></article><article>${c.w.map(([q,w])=>`<div class="cw"><p>${q}</p>${word(w)}</div>`).join('')}</article><article class="sent"><h3>ข้อความลับ</h3>${c.s.split(' ').map(word).join('')}</article><div id="keys">${['QWERTYUIOP','ASDFGHJKL','ZXCVBNM'].map((r,i)=>`<div>${[...r].map(k=>`<button data-key="${k}">${k}</button>`).join('')}${i==2?'<button class="del" data-key="">ลบ</button>':''}</div>`).join('')}</div>`;sel=-1;step();paint()},
+ case(c){const v=S.inp[2],opt=(k,list,lab)=>`<label>${lab}<select id="c-${k}" data-c="${k}"><option value="">เลือก</option>${list.map(n=>`<option${v[k]==n?' selected':''}>${n}</option>`).join('')}</select></label>`;let b='';
+  if(c.kind=='rooms')b=`<div class="rooms"><span></span><span>ตะวันตก</span><span>ตรงกลาง</span><span>ตะวันออก</span>${[4,3,2,1].map(f=>`<span>ชั้น ${f}</span>${[0,1,2].map(k=>`<div class="room">${[...'ABCD'].map(g=>`<button data-n="${f}${k}${g}" aria-pressed="${!!v[f+''+k+g]}" aria-label="ยาม ${g} ชั้น ${f} ห้อง ${k+1}">${g}</button>`).join('')}</div>`).join('')}`).join('')}</div>`;
+  if(c.kind=='tree'){const s=k=>opt(k,c.names,c.slots[k][0]);b=`<div class="tree"><div>${s('gp')+s('gm')}</div><div class="kids"><div>${s('h1')+s('d1')+s('k1')}</div><div>${s('d2')+s('cat')}</div><div>${s('s3')+s('w3')+s('a')+s('b')+s('c')}</div></div></div>`}
+  if(c.kind=='table')b=`<div class="tab">${c.rows.map((r,i)=>`<div><strong>${r}</strong>${c.cols.map(([n,l],j)=>opt(i+'-'+j,l,n)).join('')}</div>`).join('')}</div>`;
+  if(c.kind=='table'&&c.cols.length>3)b=b.replace('class="tab"','class="tab wide"');
+  if(c.kind=='score')b=`<div class="tab score">${c.rows.map((r,i)=>`<div><strong>${r}</strong>${c.cols.map((n,j)=>`<label>${n}<input id="c-${i}-${j}" data-c="${i}-${j}" inputmode="numeric" maxlength="3" autocomplete="off"></label>`).join('')}</div>`).join('')}</div>`;
+  if(c.kind=='web')b=`<p style="margin-bottom:8px">แตะชื่อสองคน แล้วเลือกความสัมพันธ์</p><svg id="web" viewBox="0 0 320 320" aria-label="ผังความสัมพันธ์"><g id="wl"></g>${c.people.map((n,i)=>{const[x,y]=spotOf(i);return `<g data-p="${n}" role="button" tabindex="0" aria-label="${n}"><circle cx="${x}" cy="${y}" r="26"/><text x="${x}" y="${y+5}">${n}</text></g>`}).join('')}</svg><div class="rels">${c.rel.map((x,i)=>`<button data-rl="${i}"><svg width="34" height="12" aria-hidden="true"><path d="M2 6H32" stroke="${x[1]}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${x[2]}"/></svg><span>${x[0]}</span><b></b></button>`).join('')}<button data-rl="x" id="cut">ลบเส้นนี้</button></div><div id="wt"></div>`;
+  if(c.kind=='map'){const hs=(i,j)=>`<button class="hs" id="c-${i}-${j}" data-h="${i}-${j}" aria-label="แถว ${i+1} ช่อง ${j+1}"></button>`,row=i=>[0,1,2].map(j=>hs(i,j)).join('')+'<i class="vr"></i>'+hs(i,3);
+   b=`<p style="margin-bottom:8px">แตะบ้านบนแผนที่ แล้วเลือกชื่อข้างล่าง</p><p class="ns">เหนือ</p><div class="map">${row(0)}<i class="hr"></i>${row(1)}${row(2)}<i class="hr"></i>${row(3)}<i class="rv">แม่น้ำ</i></div><p class="ns">ใต้</p><div class="chips">${c.sol.flat().sort((a,b)=>a.localeCompare(b,'th')).map(n=>`<button data-nm="${n}">${n}</button>`).join('')}</div>`}
+  $('gb').innerHTML=`<article><h3>${c.t}</h3><p>${c.story}</p></article><article><h3>เบาะแส</h3><ol>${c.clues.map(x=>`<li>${x}</li>`).join('')}</ol></article><article><h3>${{tree:'ผังครอบครัว',map:'แผนที่เมือง',web:'ผังความสัมพันธ์',score:'ตารางคะแนน'}[c.kind]||(c.sol?'ตารางคำตอบ':'ตารางช่วยคิด')}</h3>${c.kind=='rooms'?'<p style="margin-bottom:10px">แตะตัวอักษรเพื่อจดว่ายามคนไหนตรวจห้องนั้น</p>':''}${b}</article>${c.ask?`<article><h3>${c.ask}</h3>${opt('ans',c.opts,'คำตอบของเธอ')}</article>`:''}`;
+  if(c.kind=='score')$('gb').querySelectorAll('[data-c]').forEach(e=>e.value=v[e.dataset.c]||'');
+  if(c.kind=='web'){duo=[];webbing()}
+  if(c.kind=='map'){spot='0-0';while(v[spot]&&nextSpot());town()}}};
+let duo=[];
+const spotOf=i=>{const a=(i*36-90)*Math.PI/180;return[160+130*Math.cos(a),160+130*Math.sin(a)]};
+const pair=(a,b)=>[a,b].sort().join('-');
+const webKey=c=>Object.fromEntries(c.rel.flatMap((x,i)=>x[3].split(' ').map(q=>[pair(...q.split('-')),i])));
+const webbing=bad=>{const c=cur(),v=S.inp[2],E=Object.entries(v),two=duo.length==2;
+ $('wl').innerHTML=E.map(([k,t])=>{const[a,b]=k.split('-').map(n=>spotOf(c.people.indexOf(n))),x=c.rel[t],d=`M${a}L${b}`;return `${bad?.includes(k)?`<path d="${d}" stroke="#ffb3a3" stroke-width="13"/>`:''}<path d="${d}" stroke="${x[1]}" stroke-width="4" stroke-dasharray="${x[2]}"/>`}).join('');
+ document.querySelectorAll('[data-p]').forEach(e=>e.classList.toggle('on',duo.includes(e.dataset.p)));
+ document.querySelectorAll('[data-rl]').forEach(e=>{const t=e.dataset.rl;if(t=='x'){e.disabled=!two||!(pair(...duo) in v);return}const n=E.filter(q=>q[1]==t).length,m=c.rel[t][3].split(' ').length;e.lastChild.textContent=n+'/'+m;e.disabled=!two||!!S.done[2]});
+ $('wt').innerHTML=c.rel.map((x,i)=>{const l=E.filter(q=>q[1]==i);return l.length?`<p><b>${x[0]}</b> ${l.map(q=>`<span class="${bad?.includes(q[0])?'bad':''}">${q[0].replace('-',' กับ ')}</span>`).join(', ')}</p>`:''}).join('')};
+const tapWho=n=>{if(S.done[2])return;duo=duo.includes(n)?duo.filter(x=>x!=n):duo.length==2?[n]:[...duo,n];$('say').textContent='';webbing()};
+const relate=t=>{if(duo.length<2)return;const k=pair(...duo);if(t=='x')delete S.inp[2][k];else S.inp[2][k]=t;duo=[];webbing();save()};
+let spot='';
+const nextSpot=()=>{for(let i=0;i<16;i++){const k=(i>>2)+'-'+i%4;if(!S.inp[2][k]){spot=k;return false}}return false};
+const town=()=>{const v=S.inp[2],used=Object.values(v);document.querySelectorAll('.hs').forEach(e=>{e.textContent=v[e.dataset.h]||'';e.classList.toggle('sel',e.dataset.h==spot&&!S.done[2]);e.classList.remove('no')});document.querySelectorAll('[data-nm]').forEach(e=>e.classList.toggle('used',used.includes(e.dataset.nm)))};
+/* คำตอบที่ถูกของทุกช่อง */
+const want=c=>c.slots?Object.fromEntries(Object.entries(c.slots).map(([k,x])=>[k,x[1]])):c.sol?Object.fromEntries(c.sol.flatMap((r,i)=>r.map((x,j)=>[i+'-'+j,x+'']))):null;
+const digits=t=>(t||'').trim().replace(/[๐-๙]/g,d=>d.charCodeAt(0)-3664);
+const good=i=>{const e=$('r'+i);e.className='ok';e.readOnly=true;$('f'+i).textContent='ถูกต้อง'};
+const paint=bad=>{const u=S.inp[1],used=Object.values(u);document.querySelectorAll('.cell').forEach(e=>{const s=e.dataset.s;e.firstChild.textContent=u[s]||'';e.classList.toggle('sel',s==sel);e.classList.toggle('bad',!!bad?.includes(s))});document.querySelectorAll('[data-key]').forEach(k=>k.classList.toggle('used',!!k.dataset.key&&used.includes(k.dataset.key)))};
+const step=()=>{const e=[...document.querySelectorAll('.cell')].find(e=>!S.inp[1][e.dataset.s]);if(e)sel=e.dataset.s};
+const type=k=>{const c=cur(),u=S.inp[1],o=codes(c),giv=[...c.give].map(l=>o[l]+'');if(S.done[1]||sel<0||giv.includes(sel+''))return;
+ if(!k){delete u[sel];paint();save();return}if(c.give.includes(k)){$('say').textContent=`ตัว ${k} มีเจ้าของแล้ว`;return}
+ for(const s in u)if(u[s]==k)delete u[s];u[sel]=k;$('say').textContent='';step();paint();save()};
+const mmss2=ms=>mmss(Math.floor(ms/1000));
+const answer=t=>{const c=SETS[GM[t].k][S.sets[t]];if(t==0)return `<ul>${c.map(x=>`<li>${x.s||x.a[0]}</li>`).join('')}</ul>`;if(t==1)return `<p><b>${c.s}</b></p><p>${c.t}</p><ul>${c.w.map(([q,w])=>`<li>${w} ${q}</li>`).join('')}</ul>`;return `${c.ans?`<p><b>${c.ans}</b></p>`:''}<ul>${(c.why||c.sol.map((r,i)=>c.kind=='map'?`แถวที่ ${i+1} จากทิศเหนือ: ${r.join(', ')}`:`${c.rows[i]}: ${r.map((x,j)=>c.kind=='score'?c.cols[j]+' '+x:x).join(', ')}`)).map(x=>`<li>${x}</li>`).join('')}</ul>`};
+const open=()=>{const g=GM[S.g];$('play').style.setProperty('--f',g.f);$('gt').textContent=g.n;$('gs').textContent=`เกม ${S.g+1}/3 · SET ${S.sets[S.g]+1} · แนะนำ ${g.m} นาที`;$('clock').textContent=mmss2(S.ms[S.g]);$('say').textContent='';draw[g.k](cur());shut()};
+const shut=()=>{const d=S.done[S.g];$('acts').hidden=!!d;if($('keys'))$('keys').hidden=!!d;$('sol').innerHTML=d?`<article class="key"><h3>${d=='win'?'ไขสำเร็จ':'เฉลย'}</h3><p>ใช้เวลาคิด ${mmss2(S.ms[S.g])} นาที</p>${answer(S.g)}</article><button class="big" id="nextg">${S.g<2?'เล่นเกมถัดไป':'รับคำอวยพรปีใหม่'}</button>`:'';if(d)$('gb').querySelectorAll('input,select,.room button,.hs,.chips button').forEach(e=>e.disabled=true)};
+const finish=how=>{S.done[S.g]=how;$('say').textContent='';if(S.g==1){const c=cur(),o=codes(c);for(const l in o)S.inp[1][o[l]]=l;sel=-1;paint()}if(S.g==2&&cur().kind=='web'){S.inp[2]=webKey(cur());duo=[];webbing()}shut();save();$('sol').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+const miss=t=>$('say').textContent=t;
+const check=()=>{const c=cur();
+ if(S.g==0){let left=0;c.forEach((x,i)=>{const e=$('r'+i),v=norm(e.value);if(S.ok[i])return;if(v&&x.a.some(a=>norm(a)==v)){S.ok[i]=1;good(i)}else{left++;e.className=v?'no':'';$('f'+i).textContent=v?'ยังไม่ใช่ ลองคิดใหม่อีกที':''}});return left?miss(`เหลืออีก ${left} ข้อ ค่อยๆ คิดได้เลย`):finish('win')}
+ if(S.g==1){const o=codes(c),u=S.inp[1],L=Object.keys(o),bad=L.filter(l=>u[o[l]]&&u[o[l]]!=l).map(l=>o[l]+''),no=L.filter(l=>!u[o[l]]).length;paint(bad);return bad.length?miss(`มี ${bad.length} สัญลักษณ์ที่ยังไม่ถูก ดูช่องสีแดง`):no?miss(`ถูกหมดเลย เหลืออีก ${no} สัญลักษณ์`):finish('win')}
+ if(c.kind=='web'){const k=webKey(c),v=S.inp[2],bad=Object.keys(v).filter(q=>k[q]!=v[q]),no=Object.keys(k).length-Object.keys(v).length+bad.length;webbing(bad);return bad.length?miss(`มี ${bad.length} เส้นที่ยังไม่ใช่ ดูเส้นและชื่อที่เป็นสีแดง`):no?miss(`ถูกหมดเลย เหลืออีก ${no} เส้น`):finish('win')}
+ const w=want(c);if(w){let bad=0,no=0;for(const k in w){const v=digits(S.inp[2][k]),x=v&&v!=w[k];$('c-'+k).classList.toggle('no',!!x);v?x&&bad++:no++}return bad?miss(`มี ${bad} ช่องที่ยังไม่ใช่ ดูช่องสีแดง`):no?miss(`ถูกหมดเลย เหลืออีก ${no} ช่อง`):finish('win')}
+ const v=S.inp[2].ans;return !v?miss('เลือกคำตอบก่อนนะ'):v==c.ans?finish('win'):miss('ยังไม่ใช่ ลองไล่เบาะแสอีกรอบ')};
+$('chk').onclick=check;
+let sure=0;$('give').onclick=()=>{if(Date.now()-sure>4000){sure=Date.now();miss('แน่ใจนะ กด "ดูเฉลย" อีกครั้งเพื่อยืนยัน');return}sure=0;finish('open')};
+$('sol').onclick=e=>{if(e.target.id=='nextg'){S.g++;view(S.g>2?'end':'play')}};
+$('gb').addEventListener('click',e=>{const c=e.target.closest('.cell'),k=e.target.closest('[data-key]'),n=e.target.closest('[data-n]');if(c&&!S.done[1]){sel=c.dataset.s;paint()}if(k)type(k.dataset.key);const who=e.target.closest('[data-p]'),rl=e.target.closest('[data-rl]');if(who)tapWho(who.dataset.p);if(rl)relate(rl.dataset.rl);const hs=e.target.closest('[data-h]'),nm=e.target.closest('[data-nm]');if(hs){spot=hs.dataset.h;town()}if(nm){const v=S.inp[2],x=nm.dataset.nm;for(const q in v)if(v[q]==x)delete v[q];v[spot]=x;nextSpot();town();save()}if(n){const v=S.inp[2],i=n.dataset.n;v[i]?delete v[i]:v[i]=1;n.setAttribute('aria-pressed',!!v[i]);save()}});
+$('gb').addEventListener('input',e=>{const d=e.target.dataset;if(d.r)S.inp[0][d.r]=e.target.value;if(d.c){S.inp[2][d.c]=e.target.value;e.target.classList.remove('no')}save()});
+addEventListener('keydown',e=>{if(where!='play'||e.ctrlKey||e.metaKey||e.altKey)return;if((e.key=='Enter'||e.key==' ')&&e.target.dataset?.p){e.preventDefault();tapWho(e.target.dataset.p)}if(S.g==0&&e.key=='Enter'&&e.target.dataset.r)check();if(S.g==1){if(/^[a-z]$/i.test(e.key))type(e.key.toUpperCase());if(e.key=='Backspace')type('')}});
+/* นับเฉพาะเวลาที่เปิดหน้าเกมอยู่ */
+let last=Date.now(),beat=0;setInterval(()=>{const n=Date.now(),d=Math.min(n-last,2000);last=n;if(where!='play'||document.hidden||S.g>2||S.done[S.g])return;S.ms[S.g]+=d;$('clock').textContent=mmss2(S.ms[S.g]);if(++beat%5==0)save()},1000);
+const finale=()=>{$('mins').textContent=Math.max(1,Math.round(S.ms.reduce((a,b)=>a+b)/60000));$('all').innerHTML='<h3>เฉลยทั้ง 3 เกม</h3>'+GM.map((g,t)=>`<details><summary>${g.n} (${mmss2(S.ms[t])} นาที)</summary>${answer(t)}</details>`).join('')};
+$('replay').onclick=()=>{const n=S.gift,s=S.sets;S=fresh();S.gift=n;S.sets=s;view('hub')};
+$('toon2').onclick=()=>{at=0;view('toon')};
+
+const boot=d=>{if(d?.clips){clips=d.clips;feed()}if(d?.start){start=d.start;run()}if(d?.ans)ans=d.ans;at=d?.at||0;load(d?.S);view(location.hash=='#quiz'&&!d?.where?'quiz':d?.where||'toon')};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({at,clips,start,ans,where,S}));
+hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script>
+</body>
+</html>
